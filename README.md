@@ -95,7 +95,7 @@ spdxSbom {
         name.set("my spdx document")
         namespace.set("https://my.org/spdx/<some UUID>")
         creator.set("Person:Goose Loosebazooka")
-        supplier.set("Organization:loosebazooka industries")
+        packageSupplier.set("Organization:loosebazooka industries")
 
         // add an uber package on the document between the document and the
         // root module of the project being analyzed, you probably don't need this
