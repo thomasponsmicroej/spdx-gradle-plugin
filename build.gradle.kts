@@ -25,6 +25,7 @@ dependencies {
     implementation("org.spdx:spdx-jackson-store:2.0.7")
     implementation("org.apache.maven:maven-model-builder:3.10.2")
     implementation("org.apache.maven:maven-model:3.10.2")
+    implementation("org.spdx:spdx-v3jsonld-store:1.0.6")
     implementation("com.google.guava:guava:33.8.0-jre")
 }
 
@@ -99,6 +100,12 @@ spotless {
     java {
         googleJavaFormat()
         licenseHeaderFile("$rootDir/config/licenseHeader")
+    }
+}
+
+tasks.named<Jar>("jar") {
+    manifest {
+        attributes("Implementation-Version" to project.version)
     }
 }
 

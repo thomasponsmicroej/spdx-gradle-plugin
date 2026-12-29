@@ -21,6 +21,8 @@ import org.gradle.api.internal.artifacts.DefaultModuleVersionIdentifier;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
 
 class URIsTest {
   private static ModuleVersionIdentifier moduleId;
@@ -114,5 +116,42 @@ class URIsTest {
     Assertions.assertEquals(
         "pkg:maven/com.test/test@1.0.0?classifier=data&repository_url=repo.other.org%2Fmaven2&type=zip",
         purl);
+  }
+
+  @Test
+  void toCanonicalPurl() {
+    var central = URI.create("https://repo.maven.apache.org/maven2/");
+    Assertions.assertEquals(
+        "pkg:maven/com.test/test@1.0.0", URIs.toCanonicalPurl(central, moduleId, null, "jar"));
+    Assertions.assertEquals(
+        "pkg:maven/com.test/test@1.0.0?classifier=data&repository_url=repo.other.org%2Fmaven2&type=zip",
+        URIs.toCanonicalPurl(URI.create("https://repo.other.org/maven2"), moduleId, "data", "zip"));
+    Assertions.assertEquals(
+        "pkg:maven/com.test/te%20st@1.0%2Bbuild%231~a",
+        URIs.toCanonicalPurl(
+            central,
+            DefaultModuleVersionIdentifier.newId("com.test", "te st", "1.0+build#1~a"),
+            null,
+            null));
+  }
+
+  @ParameterizedTest
+  @CsvSource({
+    "https://user:password@example.com/maven2, https://example.com/maven2",
+    "https://token@example.com:8443/maven2/, https://example.com:8443/maven2/",
+    "https://user:password@my_host/maven2, https://my_host/maven2",
+    "https://user:p@ssword@example.com/maven2, https://example.com/maven2",
+    "scm:git:https://user:password@example.com/repo, scm:git:https://example.com/repo",
+    "ssh://git:password@example.com/repo, ssh://git@example.com/repo",
+    "ssh://git@example.com:22/repo, ssh://git@example.com:22/repo",
+    "git@example.com:org/repo, git@example.com:org/repo",
+    "https://example.com/a@b, https://example.com/a@b",
+    "https://user:password@example.com/a?b=ssh://c, https://example.com/a?b=ssh://c",
+    "https://example.com/a?b=https://c@d, https://example.com/a?b=https://c@d",
+    "example.com/repo, example.com/repo",
+    "file:/home/user/repo, file:/home/user/repo"
+  })
+  void removeCredentials(String uri, String expected) {
+    Assertions.assertEquals(expected, URIs.removeCredentials(uri));
   }
 }

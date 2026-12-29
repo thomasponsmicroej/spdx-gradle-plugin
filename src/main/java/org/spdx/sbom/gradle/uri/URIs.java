@@ -20,6 +20,7 @@ import java.net.URLEncoder;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
+import javax.annotation.Nullable;
 import org.gradle.api.artifacts.ModuleVersionIdentifier;
 
 public class URIs {
@@ -40,6 +41,14 @@ public class URIs {
             + "/"
             + URLEncoder.encode(filename, StandardCharsets.UTF_8);
     return repoUri.resolve(modulePath);
+  }
+
+  /** Removes the user and the password from a uri, but keeps the user of an ssh uri. */
+  public static String removeCredentials(String uri) {
+    // not all scm uris are valid java uris
+    return uri.matches("[^/?#]*ssh://.*")
+        ? uri.replaceFirst("(ssh://[^/?#:@]*):[^/?#]*@", "$1@")
+        : uri.replaceFirst("^([^/?#]*://)[^/?#]*@", "$1");
   }
 
   public static String toPurl(URI repoUri, ModuleVersionIdentifier moduleId) {
@@ -81,6 +90,42 @@ public class URIs {
       locator = locator + "?" + String.join("&", params);
     }
     return locator;
+  }
+
+  /** Creates a purl with encoded values, and without the url of the default maven repository. */
+  public static String toCanonicalPurl(
+      URI repoUri,
+      ModuleVersionIdentifier moduleId,
+      @Nullable String classifier,
+      @Nullable String extension) {
+    // the qualifiers are in alphabetical order
+    List<String> qualifiers = new ArrayList<>();
+    if (classifier != null && !classifier.isEmpty()) {
+      qualifiers.add("classifier=" + encodePurl(classifier));
+    }
+    String repo = trimTrailingSlashes(repoUri.toString());
+    if (!repo.equals("https://repo.maven.apache.org/maven2") && !repo.equals("NOASSERTION")) {
+      qualifiers.add(
+          "repository_url=" + encodePurl(trimPrefix(trimPrefix(repo, "http://"), "https://")));
+    }
+    if (extension != null && !extension.isEmpty() && !extension.equals("jar")) {
+      qualifiers.add("type=" + encodePurl(extension));
+    }
+    return "pkg:maven/"
+        + encodePurl(moduleId.getGroup())
+        + "/"
+        + encodePurl(moduleId.getName())
+        + "@"
+        + encodePurl(moduleId.getVersion())
+        + (qualifiers.isEmpty() ? "" : "?" + String.join("&", qualifiers));
+  }
+
+  private static String encodePurl(String value) {
+    return URLEncoder.encode(value, StandardCharsets.UTF_8)
+        .replace("+", "%20")
+        .replace("*", "%2A")
+        .replace("%7E", "~")
+        .replace("%3A", ":");
   }
 
   private static String trimPrefix(String str, String prefix) {

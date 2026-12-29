@@ -170,8 +170,11 @@ public class PomResolver {
                                   .name(OptionalOfNonEmpty(d.getName()))
                                   .email(OptionalOfNonEmpty(d.getEmail()))
                                   .organization(OptionalOfNonEmpty(d.getOrganization()))
+                                  .organizationUrl(OptionalOfNonEmpty(d.getOrganizationUrl()))
                                   .build())
                       .collect(Collectors.toList()))
+              .scmUrl(
+                  Optional.ofNullable(model.getScm()).flatMap(s -> OptionalOfNonEmpty(s.getUrl())))
               .build());
     }
     return new LinkedHashMap<>(effectivePoms);

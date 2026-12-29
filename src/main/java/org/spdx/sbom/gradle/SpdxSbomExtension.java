@@ -69,7 +69,11 @@ public interface SpdxSbomExtension {
 
     public abstract Property<String> getCreator();
 
+    public abstract Property<String> getCreatorUrl();
+
     public abstract Property<String> getPackageSupplier();
+
+    public abstract Property<String> getPackageSupplierUrl();
 
     @Nested
     public abstract UberPackage getUberPackage();
@@ -85,5 +89,7 @@ public interface SpdxSbomExtension {
     Property<String> getVersion();
 
     Property<String> getSupplier();
+
+    Property<String> getSupplierUrl();
   }
 }

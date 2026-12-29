@@ -34,6 +34,8 @@ public interface PomInfo {
 
   List<DeveloperInfo> getDevelopers();
 
+  Optional<String> getScmUrl();
+
   @Immutable
   interface LicenseInfo {
     @Nullable
@@ -60,5 +62,7 @@ public interface PomInfo {
     Optional<String> getEmail();
 
     Optional<String> getOrganization();
+
+    Optional<String> getOrganizationUrl();
   }
 }

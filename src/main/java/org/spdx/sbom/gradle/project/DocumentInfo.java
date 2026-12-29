@@ -33,9 +33,13 @@ public interface DocumentInfo {
 
   Optional<String> getCreator();
 
+  Optional<String> getCreatorUrl();
+
   Optional<UberPackageInfo> getUberPackageInfo();
 
   Optional<String> getSupplier();
+
+  Optional<String> getSupplierUrl();
 
   @Immutable
   @Serial.Version(1)
@@ -45,6 +49,8 @@ public interface DocumentInfo {
     String getVersion();
 
     String getSupplier();
+
+    Optional<String> getSupplierUrl();
   }
 
   static DocumentInfo from(SpdxSbomExtension.Target target) {
@@ -54,7 +60,9 @@ public interface DocumentInfo {
             .name(document.getName().get().trim())
             .namespace(document.getNamespace().get().trim())
             .creator(trimmedOptional(document.getCreator()))
-            .supplier(trimmedOptional(document.getPackageSupplier()));
+            .creatorUrl(trimmedOptional(document.getCreatorUrl()))
+            .supplier(trimmedOptional(document.getPackageSupplier()))
+            .supplierUrl(trimmedOptional(document.getPackageSupplierUrl()));
     var uberPackage = target.getDocument().getUberPackage();
     if (!uberPackage.getName().isPresent()
         && !uberPackage.getSupplier().isPresent()
@@ -69,6 +77,7 @@ public interface DocumentInfo {
                   .name(uberPackage.getName().get().trim())
                   .version(uberPackage.getVersion().get().trim())
                   .supplier(uberPackage.getSupplier().get().trim())
+                  .supplierUrl(trimmedOptional(uberPackage.getSupplierUrl()))
                   .build())
           .build();
     } else {
