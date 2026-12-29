@@ -479,7 +479,7 @@ public class SpdxDocumentBuilder {
   // Note: This prefix matching keys off "name-version-", which does not match timestamped filenames
   // of resolved SNAPSHOT versions (e.g. name-version-timestamp-build.jar). Classifiers on snapshots
   // may be silently dropped.
-  private static Optional<String> getClassifier(ModuleVersionIdentifier moduleId, String filename) {
+  static Optional<String> getClassifier(ModuleVersionIdentifier moduleId, String filename) {
     String prefix = moduleId.getName() + "-" + moduleId.getVersion() + "-";
     if (filename.startsWith(prefix)) {
       int extIndex = filename.lastIndexOf('.');
@@ -490,7 +490,7 @@ public class SpdxDocumentBuilder {
     return Optional.empty();
   }
 
-  private static String getExtension(String filename) {
+  static String getExtension(String filename) {
     int extIndex = filename.lastIndexOf('.');
     if (extIndex > 0 && extIndex < filename.length() - 1) {
       return filename.substring(extIndex + 1);

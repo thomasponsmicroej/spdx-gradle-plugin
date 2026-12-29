@@ -25,6 +25,8 @@ import org.spdx.sbom.gradle.SpdxSbomExtension;
 @Immutable
 @Serial.Version(1)
 public interface DocumentInfo {
+  String DEFAULT_NAMESPACE = "https://example.com/UUID";
+
   String getNamespace();
 
   String getName();

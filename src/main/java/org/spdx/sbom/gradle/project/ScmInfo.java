@@ -23,6 +23,9 @@ import org.spdx.sbom.gradle.SpdxSbomExtension;
 @Immutable
 @Serial.Version(1)
 public abstract class ScmInfo {
+  public static final String NO_SCM_URI = "<no-scm-uri>";
+  public static final String NO_SCM_REVISION = "<no-scm-revision>";
+
   public abstract String getTool();
 
   public abstract String getUri();

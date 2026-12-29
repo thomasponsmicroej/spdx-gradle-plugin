@@ -71,13 +71,17 @@ public class SpdxLicenses {
         logger, doc, doc.getModelStore(), doc.getCopyManager(), spdxKnownLicenses);
   }
 
+  public AnyLicenseInfo parseSpdxLicense(String expression) throws InvalidSPDXAnalysisException {
+    return parseCompatV2(validateSpdxLicense(expression));
+  }
+
   /**
-   * Validates and parses an explicit {@code license} string configured on an SBOM target, enforcing
+   * Validates and trims an explicit {@code license} string configured on an SBOM target, enforcing
    * exact case-sensitivity for listed IDs, {@code WITH} exceptions, operators ({@code AND}, {@code
    * OR}, {@code +}), and standalone {@code NONE}/{@code NOASSERTION}, while rejecting {@code
    * LicenseRef-*} identifiers.
    */
-  public AnyLicenseInfo parseSpdxLicense(String expression) throws InvalidSPDXAnalysisException {
+  static String validateSpdxLicense(String expression) {
     String trimmed = expression.trim();
     if (!"NONE".equals(trimmed)
         && !"NOASSERTION".equals(trimmed)
@@ -90,7 +94,7 @@ public class SpdxLicenses {
               + "'"
               + hint.map(id -> " (did you mean '" + id + "'?)").orElse(""));
     }
-    return parseCompatV2(trimmed);
+    return trimmed;
   }
 
   public AnyLicenseInfo asSpdxLicense(List<LicenseInfo> licenses)
@@ -133,33 +137,40 @@ public class SpdxLicenses {
   }
 
   /**
-   * Resolves a POM license by: (1) exact SPDX ID/expression in name, (2) normalized URL, (3)
-   * standard license name from licenses.json, or (4) a generated ExtractedLicenseInfo preserving
-   * the raw URL.
+   * Resolves a POM license to a listed license expression, or to a generated ExtractedLicenseInfo
+   * preserving the raw URL.
    */
   private AnyLicenseInfo resolveUncached(LicenseInfo license, @Nullable String normalizedUrl)
       throws InvalidSPDXAnalysisException {
-    String name = license.getName();
-    if (name != null && isValidListedExpression(name)) {
-      return parseCompatV2(name);
-    }
-
-    ListedLicenses listed = ListedLicenses.getListedLicenses();
-    Optional<String> knownId =
-        Optional.ofNullable(normalizedUrl)
-            .flatMap(knownLicenses::getIdForNormalizedUrl)
-            .filter(listed::isSpdxListedLicenseId)
-            .or(
-                () ->
-                    Optional.ofNullable(name)
-                        .flatMap(knownLicenses::getIdForName)
-                        .filter(listed::isSpdxListedLicenseId));
-    if (knownId.isPresent()) {
-      return parseCompatV2(knownId.get());
+    Optional<String> expression =
+        findListedExpression(license.getName(), normalizedUrl, knownLicenses);
+    if (expression.isPresent()) {
+      return parseCompatV2(expression.get());
     }
 
     logger.debug("Non spdx-standard license detected in package: {}", license);
-    return createNewUnknownLicense(name, license.getUrl());
+    return createNewUnknownLicense(license.getName(), license.getUrl());
+  }
+
+  /**
+   * Finds the listed license expression of a POM license by: (1) exact SPDX ID/expression in name,
+   * (2) normalized URL, or (3) standard license name from licenses.json.
+   */
+  static Optional<String> findListedExpression(
+      @Nullable String name, @Nullable String normalizedUrl, SpdxKnownLicenses knownLicenses) {
+    if (name != null && isValidListedExpression(name)) {
+      return Optional.of(name);
+    }
+
+    ListedLicenses listed = ListedLicenses.getListedLicenses();
+    return Optional.ofNullable(normalizedUrl)
+        .flatMap(knownLicenses::getIdForNormalizedUrl)
+        .filter(listed::isSpdxListedLicenseId)
+        .or(
+            () ->
+                Optional.ofNullable(name)
+                    .flatMap(knownLicenses::getIdForName)
+                    .filter(listed::isSpdxListedLicenseId));
   }
 
   private AnyLicenseInfo parseCompatV2(String expression) throws InvalidSPDXAnalysisException {

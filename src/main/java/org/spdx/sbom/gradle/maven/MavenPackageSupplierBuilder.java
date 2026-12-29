@@ -22,21 +22,33 @@ import java.util.stream.Stream;
 import org.apache.maven.model.Organization;
 
 public class MavenPackageSupplierBuilder {
+
+  public record Supplier(String type, String name, Optional<String> email) {
+    @Override
+    public String toString() {
+      return type + ": " + name + email.map(e -> " (" + e + ")").orElse("");
+    }
+  }
+
   public static String buildPackageSupplier(PomInfo pomInfo) {
+    return findSupplier(pomInfo).map(Supplier::toString).orElse("Organization: NOASSERTION");
+  }
+
+  public static Optional<Supplier> findSupplier(PomInfo pomInfo) {
     var organizationName =
         pomInfo
             .getOrganization()
             .map(Organization::getName)
             .map(String::trim)
             .filter(o -> !o.isEmpty())
-            .map(n -> "Organization: " + n);
+            .map(MavenPackageSupplierBuilder::organization);
 
     // if all the developers have the same organization, use it as the supplier
     var developersOrganization =
         pomInfo.getDevelopers().stream()
             .map(d -> d.getOrganization().orElse(null))
             .collect(uniqueOrEmpty())
-            .map(o -> "Organization: " + o);
+            .map(MavenPackageSupplierBuilder::organization);
 
     // otherwise find the first developer that has a name, or only has an organization
     // and construct the supplier based on those properties
@@ -49,13 +61,14 @@ public class MavenPackageSupplierBuilder {
             .findFirst()
             .flatMap(MavenPackageSupplierBuilder::findPackageSupplierFromDeveloper);
 
-    var packageSupplier =
-        Stream.of(organizationName, developersOrganization, supplierFromDeveloper)
-            .filter(Optional::isPresent)
-            .findFirst()
-            .flatMap(v -> v);
+    return Stream.of(organizationName, developersOrganization, supplierFromDeveloper)
+        .filter(Optional::isPresent)
+        .findFirst()
+        .flatMap(v -> v);
+  }
 
-    return packageSupplier.orElse("Organization: NOASSERTION");
+  private static Supplier organization(String name) {
+    return new Supplier("Organization", name, Optional.empty());
   }
 
   private static <T> Collector<T, Set<T>, Optional<T>> uniqueOrEmpty() {
@@ -69,19 +82,13 @@ public class MavenPackageSupplierBuilder {
         set -> set.size() == 1 ? Optional.ofNullable(set.iterator().next()) : Optional.empty());
   }
 
-  private static Optional<String> findPackageSupplierFromDeveloper(PomInfo.DeveloperInfo d) {
+  private static Optional<Supplier> findPackageSupplierFromDeveloper(PomInfo.DeveloperInfo d) {
     Optional<String> name = d.getName();
-    Optional<String> email = d.getEmail();
     Optional<String> organization = d.getOrganization();
 
     if (name.isPresent()) {
-      return email
-          .map(s -> String.format("Person: %s (%s)", name.get(), s))
-          .or(() -> Optional.of(String.format("Person: %s", name.get())));
-    } else if (organization.isPresent()) {
-      return Optional.of(String.format("Organization: %s", organization.get()));
+      return Optional.of(new Supplier("Person", name.get(), d.getEmail()));
     }
-
-    return Optional.empty();
+    return organization.map(MavenPackageSupplierBuilder::organization);
   }
 }

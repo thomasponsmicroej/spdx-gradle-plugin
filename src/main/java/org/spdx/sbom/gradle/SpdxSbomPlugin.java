@@ -103,10 +103,10 @@ public class SpdxSbomPlugin implements Plugin<Project> {
             target -> {
               target.getConfigurations().convention(Collections.singleton("runtimeClasspath"));
               target.getDocument().getName().convention(project.getName());
-              target.getDocument().getNamespace().convention("https://example.com/UUID");
+              target.getDocument().getNamespace().convention(DocumentInfo.DEFAULT_NAMESPACE);
               target.getScm().getTool().convention("git");
-              target.getScm().getRevision().convention("<no-scm-revision>");
-              target.getScm().getUri().convention("<no-scm-uri>");
+              target.getScm().getRevision().convention(ScmInfo.NO_SCM_REVISION);
+              target.getScm().getUri().convention(ScmInfo.NO_SCM_URI);
               target
                   .getOutputFile()
                   .convention(
