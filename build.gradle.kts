@@ -75,6 +75,11 @@ testing {
 
 gradlePlugin.testSourceSets(sourceSets.getByName("functionalTest"))
 
+tasks.named<Test>("functionalTest") {
+    // the spdx 3 json-ld verification of tools-java needs more than the default heap
+    maxHeapSize = "1g"
+}
+
 tasks.named<Task>("check") {
     dependsOn(tasks.named("functionalTest"))
 }

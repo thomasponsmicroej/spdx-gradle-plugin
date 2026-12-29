@@ -26,6 +26,8 @@ public interface SpdxSbomExtension {
 
   Property<Boolean> getOnlyUseLocalLicenses();
 
+  Property<String> getSpdxVersion();
+
   NamedDomainObjectContainer<Target> getTargets();
 
   abstract class Target {
@@ -34,6 +36,10 @@ public interface SpdxSbomExtension {
     public abstract ListProperty<String> getConfigurations();
 
     public abstract Property<Boolean> getIgnoreNonMavenDependencies();
+
+    public abstract Property<String> getSpdxVersion();
+
+    public abstract Property<Boolean> getConcludedLicenseFromDeclared();
 
     public abstract RegularFileProperty getOutputFile();
 

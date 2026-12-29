@@ -84,6 +84,7 @@ public class SpdxSbomPlugin implements Plugin<Project> {
     extension
         .getOnlyUseLocalLicenses()
         .convention(project.getGradle().getStartParameter().isOffline());
+    extension.getSpdxVersion().convention(DocumentInfo.SPDX_VERSION_2);
 
     Provider<SpdxKnownLicensesService> knownLicenseServiceProvider =
         project
@@ -102,6 +103,8 @@ public class SpdxSbomPlugin implements Plugin<Project> {
         .configureEach(
             target -> {
               target.getConfigurations().convention(Collections.singleton("runtimeClasspath"));
+              target.getSpdxVersion().convention(extension.getSpdxVersion());
+              target.getConcludedLicenseFromDeclared().convention(false);
               target.getDocument().getName().convention(project.getName());
               target.getDocument().getNamespace().convention(DocumentInfo.DEFAULT_NAMESPACE);
               target.getScm().getTool().convention("git");
@@ -113,7 +116,16 @@ public class SpdxSbomPlugin implements Plugin<Project> {
                       project
                           .getLayout()
                           .getBuildDirectory()
-                          .file("spdx/" + target.getName() + ".spdx.json"));
+                          .file(
+                              target
+                                  .getSpdxVersion()
+                                  .map(
+                                      version ->
+                                          "spdx/"
+                                              + target.getName()
+                                              + (DocumentInfo.SPDX_VERSION_3.equals(version.trim())
+                                                  ? ".spdx3.json"
+                                                  : ".spdx.json"))));
             });
     TaskProvider<Task> aggregate =
         project
@@ -149,6 +161,7 @@ public class SpdxSbomPlugin implements Plugin<Project> {
                   t.getScmInfo().set(ScmInfo.from(target));
                   t.getLicense().set(target.getLicense());
                   t.getIgnoreNonMavenDependencies().set(target.getIgnoreNonMavenDependencies());
+                  t.getConcludedLicenseFromDeclared().set(target.getConcludedLicenseFromDeclared());
 
                   boolean hasAndroidPlugin = project.getPlugins().hasPlugin("com.android.base");
 

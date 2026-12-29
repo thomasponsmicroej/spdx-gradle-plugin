@@ -15,12 +15,14 @@
  */
 package org.spdx.test;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.Arrays;
+import java.util.List;
 import java.util.stream.Collectors;
 import org.gradle.testkit.runner.GradleRunner;
 import org.spdx.tools.SpdxToolsHelper;
@@ -101,6 +103,21 @@ public class FunctionalTest {
     System.out.println(sbom);
     SpdxToolsHelper.initialize();
     Verify.verify(outputFile.toFile().getAbsolutePath(), SpdxToolsHelper.SerFileType.JSON);
+    return sbom;
+  }
+
+  /**
+   * Verify a generated spdx 3 sbom, fail on any verification error and return the contents of the
+   * sbom for further processing.
+   */
+  public String verifySpdx3(Path outputFile) throws IOException, SpdxVerificationException {
+    assertTrue(Files.isRegularFile(outputFile));
+    var sbom = Files.readString(outputFile);
+    System.out.println(sbom);
+    SpdxToolsHelper.initialize();
+    assertEquals(
+        List.of(),
+        Verify.verify(outputFile.toFile().getAbsolutePath(), SpdxToolsHelper.SerFileType.JSONLD));
     return sbom;
   }
 }

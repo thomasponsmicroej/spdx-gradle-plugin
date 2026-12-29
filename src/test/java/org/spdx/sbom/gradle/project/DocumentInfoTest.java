@@ -60,6 +60,7 @@ class DocumentInfoTest {
                 .getByType(SpdxSbomExtension.class)
                 .getTargets()
                 .getByName("test"));
+    Assertions.assertEquals("2.3", di.getSpdxVersion());
     Assertions.assertEquals("test-name", di.getName());
     Assertions.assertEquals("test-namespace", di.getNamespace());
     Assertions.assertEquals(Optional.of("test-creator"), di.getCreator());

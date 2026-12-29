@@ -20,13 +20,17 @@ import java.io.IOException;
 import java.net.URISyntaxException;
 import java.net.URL;
 import java.nio.file.Path;
+import java.util.Map;
+import java.util.Set;
 import org.apache.commons.io.FileUtils;
 import org.hamcrest.MatcherAssert;
 import org.hamcrest.Matchers;
+import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.CleanupMode;
 import org.junit.jupiter.api.io.TempDir;
 import org.spdx.test.FunctionalTest;
+import org.spdx.test.Spdx3Graph;
 import org.spdx.tools.SpdxVerificationException;
 
 public class IvyDependencyTest {
@@ -125,6 +129,10 @@ public class IvyDependencyTest {
                     release {
                       ignoreNonMavenDependencies = true
                     }
+                    spdx3 {
+                      ignoreNonMavenDependencies = true
+                      spdxVersion = '3.0.1'
+                    }
                   }
                 }
                 """
@@ -142,10 +150,16 @@ public class IvyDependencyTest {
     FileUtils.copyDirectory(
         new File(ivyRepositoryFolder.toURI()).getParentFile(), projectDir.toFile());
 
-    var result = test.newGradleRunner().withArguments("spdxSbomForRelease", "--stacktrace").build();
+    var result = test.newGradleRunner().withArguments("spdxSbom", "--stacktrace").build();
 
     Path outputFile = test.getFile("build/spdx/release.spdx.json");
     test.verifyBasic(outputFile);
+
+    var graph = Spdx3Graph.parse(test.verifySpdx3(test.getFile("build/spdx/spdx3.spdx3.json")));
+    String project = "spdx-functional-test-project";
+    Assertions.assertEquals(
+        Map.of(project, Set.of("NoAssertionElement")), graph.getTargets("dependsOn"));
+    Assertions.assertEquals("incomplete", graph.getCompleteness(project, "dependsOn"));
 
     MatcherAssert.assertThat(
         result.getOutput(),

@@ -49,8 +49,10 @@ import org.spdx.sbom.gradle.project.ProjectInfoService;
 import org.spdx.sbom.gradle.project.ScmInfo;
 import org.spdx.sbom.gradle.utils.SpdxDocumentBuilder;
 import org.spdx.sbom.gradle.utils.SpdxKnownLicensesService;
+import org.spdx.sbom.gradle.utils.SpdxV3DocumentBuilder;
 import org.spdx.storage.ISerializableModelStore;
 import org.spdx.storage.simple.InMemSpdxStore;
+import org.spdx.v3jsonldstore.JsonLDStore;
 
 @DisableCachingByDefault(
     because = "Generates SBOM which is not easily cacheable due to varying external dependencies")
@@ -71,6 +73,10 @@ public abstract class SpdxSbomTask extends DefaultTask {
   @Input
   @Optional
   abstract Property<Boolean> getIgnoreNonMavenDependencies();
+
+  @Input
+  @Optional
+  abstract Property<Boolean> getConcludedLicenseFromDeclared();
 
   @OutputFile
   public abstract RegularFileProperty getOutputFile();
@@ -107,13 +113,14 @@ public abstract class SpdxSbomTask extends DefaultTask {
 
   @TaskAction
   public void generateSbom() throws Exception {
+    if (DocumentInfo.SPDX_VERSION_3.equals(getDocumentInfo().get().getSpdxVersion())) {
+      generateSpdx3Sbom();
+      return;
+    }
     SpdxModelFactory.init();
     ISerializableModelStore modelStore =
         new MultiFormatStore(new InMemSpdxStore(), Format.JSON_PRETTY);
 
-    var uriMap =
-        getMavenRepositories().get().entrySet().stream()
-            .collect(Collectors.toMap(Map.Entry::getKey, e -> URI.create(e.getValue())));
     SpdxDocumentBuilder documentBuilder =
         new SpdxDocumentBuilder(
             getThisProject().get(),
@@ -121,7 +128,7 @@ public abstract class SpdxSbomTask extends DefaultTask {
             getLogger(),
             modelStore,
             getResolvedArtifacts().get(),
-            uriMap,
+            getMavenRepositoryUris(),
             getPoms().get(),
             getTaskExtension().getOrNull(),
             getDocumentInfo().get(),
@@ -143,5 +150,46 @@ public abstract class SpdxSbomTask extends DefaultTask {
     try (FileOutputStream out = new FileOutputStream(getOutputFile().get().getAsFile())) {
       modelStore.serialize(out, doc);
     }
+  }
+
+  private void generateSpdx3Sbom() throws Exception {
+    SpdxModelFactory.init();
+    JsonLDStore modelStore = new JsonLDStore(new InMemSpdxStore());
+    modelStore.setUseExternalListedElements(true);
+
+    SpdxV3DocumentBuilder documentBuilder =
+        new SpdxV3DocumentBuilder(
+            getThisProject().get(),
+            getAllProjectInfo(),
+            getLogger(),
+            modelStore,
+            getResolvedArtifacts().get(),
+            getMavenRepositoryUris(),
+            getPoms().get(),
+            getTaskExtension().getOrNull(),
+            getDocumentInfo().get(),
+            getScmInfo().get(),
+            getLicense().getOrNull(),
+            getSpdxKnownLicensesService().get().getKnownLicenses(),
+            getIgnoreNonMavenDependencies().getOrElse(false),
+            getConcludedLicenseFromDeclared().getOrElse(false));
+
+    for (var rootComponent : getRootComponents().get()) {
+      documentBuilder.add(rootComponent);
+    }
+
+    var doc = documentBuilder.build();
+
+    List<String> verificationErrors = doc.verify();
+    verificationErrors.forEach(errors -> getLogger().warn(errors));
+
+    try (FileOutputStream out = new FileOutputStream(getOutputFile().get().getAsFile())) {
+      modelStore.serialize(out);
+    }
+  }
+
+  private Map<String, URI> getMavenRepositoryUris() {
+    return getMavenRepositories().get().entrySet().stream()
+        .collect(Collectors.toMap(Map.Entry::getKey, e -> URI.create(e.getValue())));
   }
 }

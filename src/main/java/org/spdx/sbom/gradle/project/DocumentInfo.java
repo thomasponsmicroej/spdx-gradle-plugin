@@ -15,6 +15,7 @@
  */
 package org.spdx.sbom.gradle.project;
 
+import java.util.List;
 import java.util.Optional;
 import org.gradle.api.GradleException;
 import org.gradle.api.provider.Provider;
@@ -26,6 +27,12 @@ import org.spdx.sbom.gradle.SpdxSbomExtension;
 @Serial.Version(1)
 public interface DocumentInfo {
   String DEFAULT_NAMESPACE = "https://example.com/UUID";
+
+  String SPDX_VERSION_2 = "2.3";
+  String SPDX_VERSION_3 = "3.0.1";
+  List<String> SPDX_VERSIONS = List.of(SPDX_VERSION_2, SPDX_VERSION_3);
+
+  String getSpdxVersion();
 
   String getNamespace();
 
@@ -54,9 +61,20 @@ public interface DocumentInfo {
   }
 
   static DocumentInfo from(SpdxSbomExtension.Target target) {
+    var spdxVersion = target.getSpdxVersion().get().trim();
+    if (!SPDX_VERSIONS.contains(spdxVersion)) {
+      throw new GradleException(
+          "Unsupported spdxVersion '"
+              + spdxVersion
+              + "' on sbom target:"
+              + target.getName()
+              + ", supported versions are "
+              + String.join(", ", SPDX_VERSIONS));
+    }
     var document = target.getDocument();
     var builder =
         ImmutableDocumentInfo.builder()
+            .spdxVersion(spdxVersion)
             .name(document.getName().get().trim())
             .namespace(document.getNamespace().get().trim())
             .creator(trimmedOptional(document.getCreator()))
