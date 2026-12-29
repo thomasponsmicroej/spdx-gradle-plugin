@@ -60,6 +60,7 @@ output in: build/spdx/release.spdx.json
 ```
 
 Example output for the plugin run on this project is [example.spdx.json](example.spdx.json)
+(SPDX 2.3) and [example.spdx3.json](example.spdx3.json) (SPDX 3.0.1)
 
 ### Configuration
 
@@ -68,6 +69,9 @@ Tasks can be configured via the extension
 spdxSbom {
   // don't download remote license data (defaults to false)
   onlyUseLocalLicenses.set(true)
+
+  // the spdx version of all targets, "2.3" (default) or "3.0.1"
+  spdxVersion.set("3.0.1")
 
   targets {
     // create a target named "release",
@@ -80,6 +84,25 @@ spdxSbom {
 
       // override the default output file
       outputFile.set(layout.buildDirectory.file("custom-spdx.filename"))
+
+      // override the spdx version of this target only, a "3.0.1" target
+      // writes json-ld to build/spdx/release.spdx3.json
+      spdxVersion.set("2.3")
+
+      // spdx 3 only: use the declared licenses as concluded licenses
+      // (defaults to false), see "SPDX 3 and regulatory requirements"
+      concludedLicenseFromDeclared.set(true)
+
+      // spdx 3 only: the files of this project that you deliver, written with their names and hashes
+      projectFiles.from(tasks.jar)
+
+      // spdx 3 only: data for dependencies, used if their POM has no license, or no creator with an
+      // email or a url. The pattern matches "group:name", the first match with a value is used
+      dependency("com.example:*") {
+        creator.set("Organization:Example Inc")
+        creatorUrl.set("https://example.com") // or an email in creator
+        license.set("Apache-2.0") // SPDX license or expression, or the name of another license
+      }
 
       // provide scm info (usually from your CI)
       scm {
@@ -94,8 +117,12 @@ spdxSbom {
       document {
         name.set("my spdx document")
         namespace.set("https://my.org/spdx/<some UUID>")
-        creator.set("Person:Goose Loosebazooka")
+        // "Person:<name>" or "Organization:<name>", with an optional email in parentheses
+        creator.set("Person:Goose Loosebazooka (goose@loosebazooka.com)")
         packageSupplier.set("Organization:loosebazooka industries")
+        // spdx 3 only: urls of the creator and the supplier, required by BSI if they have no email
+        creatorUrl.set("https://loosebazooka.com/goose")
+        packageSupplierUrl.set("https://loosebazooka.com")
 
         // add an uber package on the document between the document and the
         // root module of the project being analyzed, you probably don't need this
@@ -105,6 +132,8 @@ spdxSbom {
           name.set("goose")
           version.set("1.2.3")
           supplier.set("Organization:loosebazooka industries")
+          // spdx 3 only, optional
+          supplierUrl.set("https://loosebazooka.com")
         }
     }
     // optionally have multiple targets
@@ -113,6 +142,49 @@ spdxSbom {
   }
 }
 ```
+
+#### SPDX 3 and regulatory requirements
+
+A `3.0.1` target describes each component with the structure of the
+[BSI TR-03183-2](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TR03183/BSI-TR-03183-2_v2_1_0.html)
+v2.1.0 SPDX mapping, which also covers the
+[CISA 2026 Minimum Elements](https://www.cisa.gov/resources-tools/resources/2026-minimum-elements-software-bill-materials-sbom)
+for an SBOM. BSI TR-03183-2 v2.1.0 requires SPDX 3.0.1, a `2.3` target cannot comply.
+
+The plugin writes:
+- data format name and version, SBOM uri (`document.namespace`)
+- SBOM creator, from `document.creator` and `document.creatorUrl` (BSI requires an email or a url)
+- timestamp (UTC), tool name and version, generation context (`build`)
+- component name, version, creator (`originatedBy`) and supplier (`suppliedBy`), from
+  `document.packageSupplier` and `document.packageSupplierUrl` for projects and from the POM organization
+  or developers for dependencies, else from `dependency`
+- home page of dependencies, from the POM
+- one `software_File` per artifact file of a dependency, of a project that this project depends on, and of
+  `projectFiles`, with its name, SHA-256 and SHA-512 hashes and the BSI executable, archive and structured properties,
+  and the download url for dependencies
+- dependencies (`dependsOn`) with their completeness
+- declared licenses, from the POM for dependencies and from `license` or the `maven-publish` POM for
+  projects (`hasDeclaredLicense`)
+- concluded (distribution) licenses (`hasConcludedLicense`), `NOASSERTION` unless `concludedLicenseFromDeclared`
+  is set, the plugin only knows the declared licenses. A license from `dependency` is a concluded license
+- source code uri (`vcs` external reference), from `scm.uri` for projects and the POM `<scm><url>` for dependencies, BSI
+  uses a separate source element for it
+- purl identifiers of dependencies
+- `NoAssertionLicense` for an unknown license, an unknown component creator or supplier is not written
+- the plugin as the SBOM creator if `document.creator` is not set
+
+The plugin does not write:
+- local file dependencies, for example `files("libs/foo.jar")`, and the dependencies that these files need, Gradle does
+  not know them. The plugin logs a warning and marks the dependencies of all projects as incomplete
+- an SBOM version, SPDX 3.0.1 has no property for it
+- an SBOM signature
+- download urls and purl identifiers for projects, and files for the uber package
+- download urls and purl identifiers for dependencies from a local (`file:`) repository, unless `mapRepoUri` gives
+  another repository
+- a component version for projects without a version
+- ScanCode identifiers for licenses that are not on the SPDX license list, these licenses use
+  `LicenseRef-spdx-gradle-plugin-<license name>` (with a number at the end when two names give the same id)
+- effective licenses, source code hashes and `security.txt` urls (optional BSI fields)
 
 #### Offline Mode / Local Licenses
 

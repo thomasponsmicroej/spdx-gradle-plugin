@@ -1,0 +1,3831 @@
+{
+  "@context" : "https://spdx.org/rdf/3.0.1/spdx-context.jsonld",
+  "@graph" : [ {
+    "@id" : "_:creationInfo_0",
+    "type" : "CreationInfo",
+    "specVersion" : "3.0.1",
+    "createdBy" : [ "https://example.com/UUID#SPDXRef-gnrtd1" ],
+    "createdUsing" : [ "https://example.com/UUID#SPDXRef-gnrtd0" ],
+    "created" : "2026-12-30T16:56:43Z"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd6",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd5",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd7",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd5",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd11",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd10" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd8",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd13",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd8",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd14",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd8",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd18",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd17" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd15",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd20",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd19" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd15",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd21",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd15",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd25",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd24" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd22",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd26",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd22",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd27",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd22",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd31",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd30" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd28",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd34",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd33" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd28",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd35",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd28",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd38",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd37" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd36",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd39",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd36",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd40",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd36",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd44",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd43" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd41",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd45",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd41",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd46",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd41",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd50",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd49" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd47",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd51",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd47",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd52",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd47",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd55",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd54" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd53",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd56",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd53",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd57",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd53",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd60",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd59" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd58",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd61",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd58",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd62",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd58",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd65",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd64" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd63",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd66",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd63",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd67",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd63",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd70",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd69" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd68",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd71",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd68",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd72",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd68",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd76",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd75" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd73",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd77",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd73",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd78",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd73",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd81",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd80" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd79",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd82",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd79",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd83",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd79",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd86",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd85" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd84",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd87",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd84",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd88",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd84",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd91",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd90" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd89",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd92",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd89",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd93",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd89",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd97",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd96" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd94",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd100",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd99" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd94",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd101",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd94",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd105",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd104" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd102",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd106",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd102",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd107",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd102",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd110",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd109" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd108",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd111",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd108",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd112",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd108",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd117",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd116" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd113",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd118",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd113",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd119",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd113",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd123",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd122" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd120",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd126",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd125" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd120",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd127",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd120",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd130",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd129" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd128",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd131",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd128",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd132",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd128",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd136",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd135" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd133",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd137",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd133",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd138",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd133",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd141",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd140" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd139",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd142",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd139",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd143",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd139",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd146",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd145" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd144",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd147",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd144",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd148",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd144",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd151",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd150" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd149",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd152",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd149",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd153",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd149",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd156",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd155" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd154",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd157",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd154",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd158",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd154",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd161",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd160" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd159",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd162",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd159",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd163",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd159",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd167",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd166" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd164",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd169",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd168" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd164",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd170",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd164",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd174",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd173" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd171",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd176",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd175" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd171",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd177",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd171",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd180",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd179" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd178",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd181",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd178",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd182",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd178",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd185",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd184" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd183",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd186",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd183",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd187",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd183",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd190",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd189" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd188",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd191",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd188",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd192",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd188",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd195",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd194" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd193",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd196",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd193",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd197",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd193",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd201",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd200" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd198",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd202",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd198",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd203",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd198",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd206",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd205" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd204",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd207",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd204",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd208",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd204",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd212",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd211" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd209",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd213",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd209",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd214",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd209",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd218",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd217" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd215",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd219",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd215",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd220",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd215",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd224",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd223" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd221",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd225",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd221",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd226",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd221",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd230",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd229" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd227",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd232",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd231" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd227",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd233",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd227",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd237",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd236" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd234",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd238",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd19" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd234",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd239",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd234",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd243",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd242" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd240",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd244",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd19" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd240",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd245",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd240",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd249",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd248" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd246",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd250",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd246",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd251",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd246",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd256",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd255" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd252",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd257",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd252",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd258",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd252",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd261",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd260" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd259",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd262",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd259",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd263",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd259",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd268",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd267" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd264",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd269",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd264",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd270",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd264",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd274",
+    "type" : "Relationship",
+    "relationshipType" : "hasDistributionArtifact",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd273" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd271",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd275",
+    "type" : "Relationship",
+    "relationshipType" : "hasDeclaredLicense",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd12" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd271",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd276",
+    "type" : "Relationship",
+    "relationshipType" : "hasConcludedLicense",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/ExpandedLicensing/NoAssertionLicense" ],
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd271",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd277",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd128", "https://example.com/UUID#SPDXRef-gnrtd144", "https://example.com/UUID#SPDXRef-gnrtd178", "https://example.com/UUID#SPDXRef-gnrtd8", "https://example.com/UUID#SPDXRef-gnrtd68", "https://example.com/UUID#SPDXRef-gnrtd246" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd5",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd278",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd41", "https://example.com/UUID#SPDXRef-gnrtd63", "https://example.com/UUID#SPDXRef-gnrtd53", "https://example.com/UUID#SPDXRef-gnrtd36", "https://example.com/UUID#SPDXRef-gnrtd58", "https://example.com/UUID#SPDXRef-gnrtd15", "https://example.com/UUID#SPDXRef-gnrtd28", "https://example.com/UUID#SPDXRef-gnrtd22" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd8",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd279",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd15",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd280",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd22",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd281",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd28",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd282",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd36",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd283",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd47" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd41",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd284",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd47",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd285",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd36", "https://example.com/UUID#SPDXRef-gnrtd15", "https://example.com/UUID#SPDXRef-gnrtd28", "https://example.com/UUID#SPDXRef-gnrtd22" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd53",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd286",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd41", "https://example.com/UUID#SPDXRef-gnrtd53" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd58",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd287",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd53", "https://example.com/UUID#SPDXRef-gnrtd15" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd63",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd288",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd73", "https://example.com/UUID#SPDXRef-gnrtd41", "https://example.com/UUID#SPDXRef-gnrtd120", "https://example.com/UUID#SPDXRef-gnrtd108", "https://example.com/UUID#SPDXRef-gnrtd89", "https://example.com/UUID#SPDXRef-gnrtd8", "https://example.com/UUID#SPDXRef-gnrtd79" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd68",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd289",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd73",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd290",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd84", "https://example.com/UUID#SPDXRef-gnrtd73" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd79",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd291",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd84",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd292",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd94", "https://example.com/UUID#SPDXRef-gnrtd73", "https://example.com/UUID#SPDXRef-gnrtd84", "https://example.com/UUID#SPDXRef-gnrtd102", "https://example.com/UUID#SPDXRef-gnrtd79" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd89",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd293",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd94",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd294",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd94" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd102",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd295",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd73", "https://example.com/UUID#SPDXRef-gnrtd113", "https://example.com/UUID#SPDXRef-gnrtd79" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd108",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd296",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd113",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd297",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd120",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd298",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd164", "https://example.com/UUID#SPDXRef-gnrtd154", "https://example.com/UUID#SPDXRef-gnrtd171", "https://example.com/UUID#SPDXRef-gnrtd159", "https://example.com/UUID#SPDXRef-gnrtd15", "https://example.com/UUID#SPDXRef-gnrtd139", "https://example.com/UUID#SPDXRef-gnrtd133", "https://example.com/UUID#SPDXRef-gnrtd144" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd128",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd299",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd133",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd300",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd139",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd301",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd149" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd144",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd302",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd149",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd303",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd149" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd154",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd304",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd159",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd305",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd171" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd164",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd306",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd171",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd307",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd73", "https://example.com/UUID#SPDXRef-gnrtd41", "https://example.com/UUID#SPDXRef-gnrtd120", "https://example.com/UUID#SPDXRef-gnrtd108", "https://example.com/UUID#SPDXRef-gnrtd209", "https://example.com/UUID#SPDXRef-gnrtd183", "https://example.com/UUID#SPDXRef-gnrtd89", "https://example.com/UUID#SPDXRef-gnrtd8", "https://example.com/UUID#SPDXRef-gnrtd79" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd178",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd308",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd198", "https://example.com/UUID#SPDXRef-gnrtd193", "https://example.com/UUID#SPDXRef-gnrtd204", "https://example.com/UUID#SPDXRef-gnrtd188" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd183",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd309",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd198", "https://example.com/UUID#SPDXRef-gnrtd193" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd188",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd310",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd193",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd311",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd198",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd312",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd204",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd313",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd183", "https://example.com/UUID#SPDXRef-gnrtd215", "https://example.com/UUID#SPDXRef-gnrtd227", "https://example.com/UUID#SPDXRef-gnrtd28", "https://example.com/UUID#SPDXRef-gnrtd234", "https://example.com/UUID#SPDXRef-gnrtd79" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd209",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd314",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd221" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd215",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd315",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd221",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd316",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd227",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd317",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd240" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd234",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd318",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd240",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd319",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://example.com/UUID#SPDXRef-gnrtd252", "https://example.com/UUID#SPDXRef-gnrtd264", "https://example.com/UUID#SPDXRef-gnrtd271", "https://example.com/UUID#SPDXRef-gnrtd47", "https://example.com/UUID#SPDXRef-gnrtd259" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd246",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd320",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd252",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd321",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd259",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd322",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd264",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd323",
+    "type" : "Relationship",
+    "relationshipType" : "dependsOn",
+    "to" : [ "https://spdx.org/rdf/3.0.1/terms/Core/NoneElement" ],
+    "completeness" : "complete",
+    "from" : "https://example.com/UUID#SPDXRef-gnrtd271",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd4",
+    "type" : "SpdxDocument",
+    "dataLicense" : "https://example.com/UUID#SPDXRef-gnrtd3",
+    "rootElement" : [ "https://example.com/UUID#SPDXRef-gnrtd2" ],
+    "name" : "spdx-gradle-plugin",
+    "profileConformance" : [ "core", "software", "simpleLicensing", "expandedLicensing" ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd0",
+    "type" : "Tool",
+    "name" : "spdx-gradle-plugin-0.14.0",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd3",
+    "type" : "simplelicensing_LicenseExpression",
+    "simplelicensing_licenseExpression" : "CC0-1.0",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd12",
+    "type" : "simplelicensing_LicenseExpression",
+    "simplelicensing_licenseExpression" : "Apache-2.0",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd19",
+    "type" : "simplelicensing_LicenseExpression",
+    "simplelicensing_licenseExpression" : "MIT",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd33",
+    "type" : "simplelicensing_LicenseExpression",
+    "simplelicensing_licenseExpression" : "LicenseRef-spdx-gradle-plugin-The-MIT-License",
+    "simplelicensing_customIdToUri" : [ {
+      "type" : "DictionaryEntry",
+      "value" : "https://example.com/UUID#SPDXRef-gnrtd32",
+      "key" : "LicenseRef-spdx-gradle-plugin-The-MIT-License"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd99",
+    "type" : "simplelicensing_LicenseExpression",
+    "simplelicensing_licenseExpression" : "LicenseRef-spdx-gradle-plugin-The-BSD-2-Clause-License",
+    "simplelicensing_customIdToUri" : [ {
+      "type" : "DictionaryEntry",
+      "value" : "https://example.com/UUID#SPDXRef-gnrtd98",
+      "key" : "LicenseRef-spdx-gradle-plugin-The-BSD-2-Clause-License"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd125",
+    "type" : "simplelicensing_LicenseExpression",
+    "simplelicensing_licenseExpression" : "LicenseRef-spdx-gradle-plugin-Public-Domain",
+    "simplelicensing_customIdToUri" : [ {
+      "type" : "DictionaryEntry",
+      "value" : "https://example.com/UUID#SPDXRef-gnrtd124",
+      "key" : "LicenseRef-spdx-gradle-plugin-Public-Domain"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd168",
+    "type" : "simplelicensing_LicenseExpression",
+    "simplelicensing_licenseExpression" : "EPL-2.0",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd175",
+    "type" : "simplelicensing_LicenseExpression",
+    "simplelicensing_licenseExpression" : "BSD-3-Clause",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd231",
+    "type" : "simplelicensing_LicenseExpression",
+    "simplelicensing_licenseExpression" : "Unicode-3.0",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd9",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "http://spdx.org",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "SPDX",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd16",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "http://www.qos.ch",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "QOS.ch",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd23",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "https://www.apache.org/",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "The Apache Software Foundation",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd29",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "https://jhedley.com/",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "Jonathan Hedley",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd42",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "https://www.google.com",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "Google",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd48",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "https://www.google.com",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "Google LLC",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd74",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "http://fasterxml.com/",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "FasterXML",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd95",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "http://fasterxml.com",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "fasterxml.com",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd103",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "http://fasterxml.com",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "FasterXML",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd134",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "https://codehaus-plexus.github.io/",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "Codehaus Plexus",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd165",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "http://www.eclipse.org/",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "The Eclipse Foundation",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd172",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "http://www.ow2.org/",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "OW2",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd199",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "http://www.apache.org/",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "The Apache Software Foundation",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd210",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "https://metaeffekt.com",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "metaeffekt GmbH",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd216",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "https://github.com/damnhandy/Handy-URI-Templates",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "Ryan J. McDonough",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd222",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "https://www.joda.org",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "Joda.org",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd228",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "https://icu.unicode.org/",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "Unicode, Inc.",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd253",
+    "type" : "Organization",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "http://www.google.com",
+      "externalIdentifierType" : "other"
+    } ],
+    "name" : "Google",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd114",
+    "type" : "Person",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "public.somov@gmail.com",
+      "externalIdentifierType" : "email"
+    } ],
+    "name" : "Andrey Somov",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd115",
+    "type" : "Person",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "alexander.maslov@gmail.com",
+      "externalIdentifierType" : "email"
+    } ],
+    "name" : "Alexander Maslov",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd121",
+    "type" : "Person",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "douglas@crockford.com",
+      "externalIdentifierType" : "email"
+    } ],
+    "name" : "Douglas Crockford",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd235",
+    "type" : "Person",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "lopx@gazeta.pl",
+      "externalIdentifierType" : "email"
+    } ],
+    "name" : "Marcin Mielzynski",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd241",
+    "type" : "Person",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "headius@headius.com",
+      "externalIdentifierType" : "email"
+    } ],
+    "name" : "Charles Oliver Nutter",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd247",
+    "type" : "Person",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "cpovirk@google.com",
+      "externalIdentifierType" : "email"
+    } ],
+    "name" : "Chris Povirk",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd254",
+    "type" : "Person",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "kevinb@google.com",
+      "externalIdentifierType" : "email"
+    } ],
+    "name" : "Kevin Bourrillion",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd265",
+    "type" : "Person",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "kevinb9n@gmail.com",
+      "externalIdentifierType" : "email"
+    } ],
+    "name" : "Kevin Bourrillion",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd266",
+    "type" : "Person",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "dpb@google.com",
+      "externalIdentifierType" : "email"
+    } ],
+    "name" : "David P. Baker",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd272",
+    "type" : "Person",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "tball@google.com",
+      "externalIdentifierType" : "email"
+    } ],
+    "name" : "Tom Ball",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd1",
+    "type" : "SoftwareAgent",
+    "name" : "spdx-gradle-plugin-0.14.0",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd32",
+    "type" : "expandedlicensing_CustomLicense",
+    "expandedlicensing_seeAlso" : [ "https://jsoup.org/license" ],
+    "simplelicensing_licenseText" : "This component is licensed under \"The MIT License\"",
+    "name" : "The MIT License",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd98",
+    "type" : "expandedlicensing_CustomLicense",
+    "expandedlicensing_seeAlso" : [ "http://www.opensource.org/licenses/bsd-license.php" ],
+    "simplelicensing_licenseText" : "This component is licensed under \"The BSD 2-Clause License\"",
+    "name" : "The BSD 2-Clause License",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd124",
+    "type" : "expandedlicensing_CustomLicense",
+    "expandedlicensing_seeAlso" : [ "https://github.com/stleary/JSON-java/blob/master/LICENSE" ],
+    "simplelicensing_licenseText" : "This component is licensed under \"Public Domain\"",
+    "name" : "Public Domain",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd10",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "7b1ce4310c1a041dede3d73591ad41c471ddbf9dc6835ea5af0fc4f451ef5cca857d01db7de6f76b80f504f7202729c26177bfdf1886ae07f8d860fe31863f74"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "8b638d79cef4e9aa25ed396f98beaa5df0c4678f4edcef38f16dfcea0fc87533"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "java-spdx-library-2.0.5.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/spdx/java-spdx-library/2.0.5/java-spdx-library-2.0.5.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd17",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "6abf6218c2558a0059f35cecc24db3ef1552dbccdfb8f32d6c9d1d8b11fd545405e04e79673219d19e17b99ca6a2a3da7d92006bcaedaa15646bf07737115d17"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "slf4j-api-2.0.20.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd24",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "69e5c9fa35da7a51a5fd2099dfe56a2d8d32cf233e2f6d770e796146440263f4"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "1c72db334ea44f932c35e602b78907865f5bab43e30c871c9be67c8184eaa778f32d7bc3ab525d5921cd28619d3f9babfd483f17de54f007ee07db2e074b0307"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "commons-lang3-3.20.0.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd30",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "b9d688df29faac621391d4f1a3391bbd756b74cdc3294ed15ae515eb9ae47eb81a8ec1ae3db4081c07a98129b03d3b24eba1dedce754328d8142c256a7ff0622"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "e9d8c856856680427f096d156f02a414289985c930998fcb519ce5be39b42003"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "jsoup-1.23.2.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.23.2/jsoup-1.23.2.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd37",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "bb09db62919a50fa5b55906013be6ca4fc7acb2e87455fac5eaf9ede2e41ce8bbafc0e5a385a561264ea4cd71bbbd3ef5a45e02d63277a201d06a0ae1636f804"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "jsr305-3.0.2.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd43",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "2cbd119bf1961c28788310963dc80ba65f58cdeec1dd139c8bdb1240faa2c36f"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "d040d19a47ca2df33365493f9813a1d0a40b91685f7d87ca445b98d37b4c1b801314aef87940dc8b43dd1b0b96f6d5e6e4296778bf1af8dbfb1091425b37da21"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "gson-2.14.0.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.14.0/gson-2.14.0.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd49",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "43b7708a96b064d86eb41d52370152bd76dc090ec1e010cc1ef9e8f17280cc9116c228c4de2e3d02c3302b1e01e8fded6fcaf2e2c79e8c2131d5b9dd59c342e3"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "24822b246a2da324006fc5a1c940b1d2cf9cd716e530155c39fea695d5ab01c4"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "error_prone_annotations-2.52.0.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd54",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "bc46e3ada7f4619515ca109646f495b9aaeb7e4ce38f509a1184a40c00d447ab"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "9d3b4c81339eb69ff45308e4972659601edcf745b311e9f9e05aa713ac4fbb25314e72109733ac99948e3e9b0062496024a6c275df8e01cf2888472e829b9506"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "spdx-java-core-1.0.5.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/spdx/spdx-java-core/1.0.5/spdx-java-core-1.0.5.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd59",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "cf360835bab5678a4bb52f804a9a20e7b0c776aa0e6d4e17829ef6abe15feda5a03f41c2d645ee35adbd5e4065b5f768d07b68991ce817fe16009e297ac4be95"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "6f50592e1f5add8838d7e4876c98cc9732b02dbff11c80db3706af4d306b3479"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "spdx-java-model-2_X-1.0.5.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/spdx/spdx-java-model-2_X/1.0.5/spdx-java-model-2_X-1.0.5.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd64",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "edfe5709e1d98b252f55cb9fcff91e8ef1e774429c5b5bd4cc24e42c4daf396e7ca487d1ab6a1ce1ae28cb91594f827ea07598e92ae27858fb95da1899e0c05b"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "04d0d02a46500b09c9926b333f85d80dcedec8cc54975c3d1372e161f8240e09"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "spdx-java-model-3_0-1.0.5.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/spdx/spdx-java-model-3_0/1.0.5/spdx-java-model-3_0-1.0.5.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd69",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "52387f89533cc597f44d7e07ad970fe9ada23ea9c6d4880673b691d29e21fb77a87bbe2ea74c96b82434690418fc4b81a7c61eabe788e166f0641b67bf4b6e9d"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "8a655db386dc9b2861c10195a9079c20d2327f4ebe80b745283be7d5ec5963b6"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "spdx-jackson-store-2.0.7.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/spdx/spdx-jackson-store/2.0.7/spdx-jackson-store-2.0.7.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd75",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "e7f0941685b4e0216e6290c42924a7d76d1ba91eec3f9c226dd9949a2d217502d5f6e6d657760d5d95284a2684ae227a820da914386e54ba2f53ceafb3b57154"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "ff167a6317be15895706c26668f45b898efe40ab8780970658210fe1393d52a6"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "jackson-core-2.22.2.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.22.2/jackson-core-2.22.2.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd80",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "09c60f98f71bc4b291da44d46299a008abd44118e48729dfdf96627796026d091053b06b9d15ba204c3675c66015f683b91910d7b445600019dd9435d8fd7509"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "d0da14c12b16b5d54719aa172d83b542ff4abeb8b0fb7db476fde8ceece760ca"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "jackson-databind-2.22.2.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.22.2/jackson-databind-2.22.2.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd85",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "63b597ec02b4e31c57266d9b96f05f301f217bc12ffb7ba046a5658d2829728930a559947b98eb6c3cc448413a96b4939427aa669ae1e2dc3597ab5d5d287f9f"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "21ddb598807d3a51a876704eb979d9296e1c6a6f47ab1826ff88c6d6a127a2d0"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "jackson-annotations-2.22.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.22/jackson-annotations-2.22.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd90",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "3e1e0e4b68cf579a67c5e2915aacd1f05f33d0ba290f38ca76e1b0605e54aabd"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "29900c8f9329e5b404a4a403a569fd93565b1563ed6117461324c8f257e7d8a1d21414d8e55616f0d129b16595de4ff5bd634ac22c6e699b20c32b69774c7701"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "jackson-dataformat-xml-2.22.2.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.22.2/jackson-dataformat-xml-2.22.2.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd96",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "4d1bf5cb3a803423c5420050c245227b944acb4ced29e8095e470bc3a742d6a057c484fa1d531b58933ed8f81d52d5bbfc8406acc4241f6e4ec4c5116fe30d53"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "7c805f36129ea9fa42b696093b7ae1eb20bb6ccec65c8280d6f33db5609ca5e1"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "stax2-api-4.3.0.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/codehaus/woodstox/stax2-api/4.3.0/stax2-api-4.3.0.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd104",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "f3baa0b19322e22ef0b5bb6739c1497167938901450e141b2e8769f0acf7ec2e5498349db007f6958de7eee00b2a9b36b0a1c09fa7877f074cb8b5ad2485559d"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "689f5be95f9bb369d6c0e8db99a99f930b0c48d6a69b46151782b5816c7ea820"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "woodstox-core-7.2.0.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/com/fasterxml/woodstox/woodstox-core/7.2.0/woodstox-core-7.2.0.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd109",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "7cebba9b75273237cac6a9f51c2de5b54c09735b9561bc34bebd80eef596ea129c74235574193321acaf989671922e46faa519125c58b54813c227cfebd7a1b5"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "f5e52c7d8914f23c5fcc00d0afbef77e20557228a6200e184bb61f69ab03fc44"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "jackson-dataformat-yaml-2.22.2.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.22.2/jackson-dataformat-yaml-2.22.2.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd116",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "e6682acf1ace77508ef13649cbf4f8d09d2cf5457bdb61d25ffb6ac0233d78dd"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "a69bea3ae0ed31b12d9fa23bf1cd3fb71bae88e231d9657f0291e3000ae17a1df50709e072134f9155158f488eba67a3f8daf879462499f07b07d9239e78933e"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "snakeyaml-2.5.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.5/snakeyaml-2.5.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd122",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "3783908fe9a001cd8aed8178795b347f9cb3c2b505809df460ef99e0df1c2fb57d7b7f204b5d68e28a56f2747bdc3138d78dbe199a2c57ab1cc32596bb102190"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "7dd2de1533e766e2b6c07d8194da85145ad313a167a4760050f5c9b6839604fe"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "json-20260814.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/json/json/20260814/json-20260814.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd129",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "2ca648b279520748aafd733af50ed336a997e66a1988e0f1ff87ef811755aa14975db5b4a75d1e2dd56ae91f9cc770b4f8d957e311695da5b14cb8ffb9aac6eb"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "0f240468b42efc793d21c764447783282b7931f54f6beb46eedb680a8cbce857"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "maven-model-builder-3.10.2.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.10.2/maven-model-builder-3.10.2.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd135",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "457307267f6d2ea2582f5449df9350b86728f46c23ccd486341087ace473e9a1"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "8d040f0e85f6d174879eeec7894408d8cb5ec1048aa835892797d20cd5f9a8cc3d19dabdfc0cb374490ba1363a12294ed0309458cf7b78eafd5f1d3ca4a81b73"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "plexus-interpolation-1.30.0.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.30.0/plexus-interpolation-1.30.0.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd140",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "e126b7ccf3e42fd1984a0beef1004a7269a337c202e59e04e8e2af714280d2f2d8d2ba5e6f59481b8dcd34aaf35c966a688d0b48ec7e96f102c274dc0d3b381e"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "91c77044a50c481636c32d916fd89c9118a72195390452c81065080f957de7ff"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "javax.inject-1.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/javax/inject/javax.inject/1/javax.inject-1.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd145",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "c024fd81e41c39d68cb400a9c2958547236f338ae0b352eadfb41ffe9427645903a61b802223a37917e1eab6ae4e5ebd8478d73fd8eb7629c40b52fdce9e0b1f"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "dee38d582509e560b73673df760f01629b599650f32ec2575f5a3c7c91a242a4"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "maven-model-3.10.2.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/3.10.2/maven-model-3.10.2.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd150",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "b25500b5548a21e0f014d56c8a24d5b3529dd77a8596f9d0b0d2f0dc5cab08d43ffea6e716e0234ef822efa9776aabcd8d20172ef63f4c853bc5c32cb8aba8e1"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "ce50e7e865a648d42497a53880a6860de5a85b354c58aac2502bc97b084671ec"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "plexus-utils-3.6.4.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.6.4/plexus-utils-3.6.4.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd155",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "494b7c9851a98f2405ea1ffa670bc3ca610b6b6c67b0a621eeaa9b87f3b6a85bcffeecbf202d2ea6992015a50fea89eed6d61f0dbb566cf14b494b3b949d5460"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "17ec804b0ab8a9763dbf82df78ff069217eb1ea55654fd70998b591cc2fb2c4b"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "maven-artifact-3.10.2.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.10.2/maven-artifact-3.10.2.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd160",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "4207cd8e8c7495f4a68fc534ac3ac591b817a9f44860e5012c9dde2fdcce1475"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "533ba7ec36aa1dfddf7bd4ecc0dc7a0f1c979a386c9dd7c783f9d37a9cb252b9e7fd883d4024767b9018b00e12617da71a2e2c22f707ce2c6d5c587aaa1e3512"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "maven-builder-support-3.10.2.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/apache/maven/maven-builder-support/3.10.2/maven-builder-support-3.10.2.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd166",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "73aeb876263725ccab2ef8a3aecd4997b12f5d3dc9f5e103c2dc8a8b1cef0623b36c82004615db4c1002d319b859a0510c0b86df0936dd8e68b592e5e37c1411"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "6e1b54f45c95627d02808979a3357f6d937088739668feea552c825c6cbbe07f"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "org.eclipse.sisu.inject-1.1.2.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.inject/1.1.2/org.eclipse.sisu.inject-1.1.2.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd173",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "c31cb163f4a86df9f85e6ceeabb0f672080e1aed64c50aeffb84d5adadde7ad19ec3d3e01b8adfc29677d7a5f2ce5a182e4c593fba72626bf9c2d6d7c36640af"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "ae4e6e10d59d0a1500317764b21881ad883f8550e33c66e6142f7032c6fb566c"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "asm-9.11.1.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.11.1/asm-9.11.1.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd179",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "2c49464dbb99ee120166af1494de2f6edf2a52668b5ec6ea5c8be823e144a67a8326d625a03e7bde2892c0683333e2c4f61c1f1517da4f569fafe1ee9ef47bed"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "d8cc80e5ce748c9c57f8babfb2f040bc0a03832d34e8859927845f10926658fe"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "spdx-v3jsonld-store-1.0.6.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/spdx/spdx-v3jsonld-store/1.0.6/spdx-v3jsonld-store-1.0.6.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd184",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "b7e1dcdc60d581de82934f4600e25af9ad9366730af1704ddcbf459e4dcc85e5"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "d44a84cdaef23cc61a05edaab66bce3e11c349045571069932e0687ed35c5e690ddc980b5fe0f93b16d01e1d4224bd721f2085e734c734eb4398e8f87f83813c"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "commons-validator-1.11.0.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/commons-validator/commons-validator/1.11.0/commons-validator-1.11.0.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd189",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "4348670579601bc1151de2f27414635c4ea0b4b53061d116c09ba319e2c4f8e91d0cb0713a964668bd5189105ac1e2b6590881850880bf5ff23cc6409f270420"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "9e44ba68ec9a3f21286fa2a8bbb003b735c0f69101bb43144b79f4f8aaa74709"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "commons-beanutils-1.11.0.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/commons-beanutils/commons-beanutils/1.11.0/commons-beanutils-1.11.0.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd194",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "5c333d925f81fdd09a80176ff15cd38381eb12e9ec2dac75f113d66006002175b33cdd9a0668100c5c6a49ae81f9f576909b89219a345a0075ed4683a997570a"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "d175dbd751dd782a63bde28c7a039520e971f25e84b79c19b8435edc3603e0dc"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "commons-logging-1.4.0.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.4.0/commons-logging-1.4.0.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd200",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "51c72f9aca7726f3c387095e66be85a6df97c74b00a25434b89188c1b8eab6e2b55accf7b9bd412430d22bd09324dec076e300b3d1fa39fccad471f0f2a3da16"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "eeeae917917144a68a741d4c0dff66aa5c5c5fd85593ff217bced3fc8ca783b8"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "commons-collections-3.2.2.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd205",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "a2c822690786b41e0a02506c7aaf7e8a4b8251ea71d6978ee03e82b11ca242e49386d6da84dbc7182d5a6fb167822aed200da2d97e2f264d63ccf8f1b9681ac8"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "e0b2b980a84fc6533c5ce291f1917b32c507f62bcad64198fff44368c2196a3d"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "commons-digester-2.1.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/commons-digester/commons-digester/2.1/commons-digester-2.1.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd211",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "51137470bffa5ca831cc80f9d4e4b6d40006efb87a9c05924d0f73f25f8f55ac1648d35ea734858af3e51b3a25f1dd8ced64ef61418e0f6a11593892da3e6bab"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "d936f89069d4002b107355c4167e062f3f1460382fbab6888dd7db76d7877ab3"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "ae-jsonschemafriend-core-0.12.5-1.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/metaeffekt/bundle/jsonschemafriend/ae-jsonschemafriend-core/0.12.5-1/ae-jsonschemafriend-core-0.12.5-1.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd217",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "1218e3164c49cfc0e508309b9a0ff78225a818c10af3f2eecca4f6844bf616adfeecb82be8b6f98ae581dd56ff90b41aaa1d996845cf9308cde6bf06ce290e2d"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "6b83846f2ff61d0aaa66997b64b883ec7b65cf13b50a4d7f58250996d429be2e"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "handy-uri-templates-2.1.8.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/com/damnhandy/handy-uri-templates/2.1.8/handy-uri-templates-2.1.8.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd223",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "ecc98e493b059112d8be05bce3682983ad84f03d7a987f4d3539f3e5fec758f7b124f4d00c1c8a452248cb10bd2ba29e11046e87cb5daba9919ddc620c57bf7d"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "d3d9f78f66ad8e8fbdcb4b4a43481eac95f3cdbcc0fe064542dfbe336c3a0e10"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "joda-time-2.10.2.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/joda-time/joda-time/2.10.2/joda-time-2.10.2.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd229",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "543e43a91d1499e331c711a756f833d6fb8cc019f9c9913c0bdf4d53009932d5"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "bb5ba16f42510986d4554884a7439e54955287fd763caa2d9a6f2ade7eb23d4e781f6e2d5506e649d4ec27b8bcd5e38e0eb1f72437190bb0b89861a77a696747"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "icu4j-75.1.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/com/ibm/icu/icu4j/75.1/icu4j-75.1.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd236",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "e4fa4dda7478d5254b80aa77014d6df05317ac55d957da9ade6c9a80968aaf49d87d58930b8ddd44333270fa38984649858655b54c3aa8463602e0da8902d53a"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "b3e4b657a3ed1d8f684114f6baa462d553a5932a865c1574695498dda8577748"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "joni-2.2.1.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/jruby/joni/joni/2.2.1/joni-2.2.1.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd242",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "625210aa07d1e08bf2f5fdc9da6c491a4e5a56e7db297cba1aa73636670ac1d62f3fd763716ef6ede862456b17169272ed9c8461d07100f95262163dc9c18ef8"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "e2f85def67d6848a7a41c648248645689e3990d17ab8f253ab2fd7e69407df67"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "jcodings-1.0.58.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/jruby/jcodings/jcodings/1.0.58/jcodings-1.0.58.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd248",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "97b79ec3f2c0a6313a0c2df51ce1abdf8907e6531803467b81efcaaf99b35161"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "ef92dc2efc21f7e6a453ca3a905e25853e1fc375a5ec51b375815f55ea72248a062534a8961d756ea1de7d95f1b8d0eca5a2dc32aeaebea6f0c808e00c476c82"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "guava-33.8.0-jre.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.8.0-jre/guava-33.8.0-jre.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd255",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "72be228e7805da5623e42bf024ded7d9147023c66b22f4dbd04ac6898201af46ee82e1f92ea51eb0595f1b49151c4b8ecb862653d4906c17609c42544ee97abf"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "failureaccess-1.0.3.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd260",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "c5987a979174cbacae2e78b319f080420cc71bcdbcf7893745731eeb93c23ed13bff8d4599441f373f3a246023d33df03e882de3015ee932a74a774afdd0782f"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd267",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "8f5ca6f5c25ee353bfbe3e5e5cd9847b3b3ed1e954a14a52c9aa016c673e02bfbc2e0f9308ad576c2a58720f8bf2139ad9883c7a881050fe96a2f87e2e623711"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "jspecify-1.0.1.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.1/jspecify-1.0.1.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd273",
+    "type" : "software_File",
+    "verifiedUsing" : [ {
+      "type" : "Hash",
+      "algorithm" : "sha256",
+      "hashValue" : "84d3a150518485f8140ea99b8a985656749629f6433c92b80c75b36aba3b099b"
+    }, {
+      "type" : "Hash",
+      "algorithm" : "sha512",
+      "hashValue" : "34ee5aad57b0b507e89c897306f73043f80fa0eb02b453e54d9052feb0808a0d2ed835d888946211921d2bf733780b19ff636479ce19b9f48814ba6008733ce1"
+    } ],
+    "software_additionalPurpose" : [ "executable", "archive", "container" ],
+    "name" : "j2objc-annotations-3.1.jar",
+    "comment" : "software_additionalPurpose field is used to indicate the properties of BSI TR-03183-2",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar" ],
+      "externalRefType" : "binaryArtifact"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd5",
+    "type" : "software_Package",
+    "software_packageVersion" : "0.14.0",
+    "description" : "A gradle plugin generating spdx sboms",
+    "name" : "spdx-gradle-plugin",
+    "software_sourceInfo" : "git+https://github.com/spdx/spdx-gradle-plugin@dev#spdx-gradle-plugin[:]",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "git+https://github.com/spdx/spdx-gradle-plugin@dev" ],
+      "externalRefType" : "vcs"
+    } ],
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd8",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd9",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/spdx/java-spdx-library/2.0.5/java-spdx-library-2.0.5.jar",
+    "software_packageVersion" : "2.0.5",
+    "software_homePage" : "https://github.com/spdx/Spdx-Java-Library",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.spdx/java-spdx-library@2.0.5",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.spdx:java-spdx-library",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd9" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/spdx/Spdx-Java-Library" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.spdx/java-spdx-library@2.0.5",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd15",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd16",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar",
+    "software_packageVersion" : "2.0.20",
+    "software_homePage" : "http://www.slf4j.org",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.slf4j/slf4j-api@2.0.20",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.slf4j:slf4j-api",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd16" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/qos-ch/slf4j/slf4j-parent/slf4j-api" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.slf4j/slf4j-api@2.0.20",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd22",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd23",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar",
+    "software_packageVersion" : "3.20.0",
+    "software_homePage" : "https://commons.apache.org/proper/commons-lang/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.apache.commons/commons-lang3@3.20.0",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.apache.commons:commons-lang3",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd23" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://gitbox.apache.org/repos/asf/commons-lang.git" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.apache.commons/commons-lang3@3.20.0",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd28",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd29",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.23.2/jsoup-1.23.2.jar",
+    "software_packageVersion" : "1.23.2",
+    "software_homePage" : "https://jsoup.org/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.jsoup/jsoup@1.23.2",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.jsoup:jsoup",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd29" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/jhy/jsoup" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.jsoup/jsoup@1.23.2",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd36",
+    "type" : "software_Package",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar",
+    "software_packageVersion" : "3.0.2",
+    "software_homePage" : "http://findbugs.sourceforge.net/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/com.google.code.findbugs/jsr305@3.0.2",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "com.google.code.findbugs:jsr305",
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://code.google.com/p/jsr-305/" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/com.google.code.findbugs/jsr305@3.0.2",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd41",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd42",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.14.0/gson-2.14.0.jar",
+    "software_packageVersion" : "2.14.0",
+    "software_homePage" : "https://github.com/google/gson",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/com.google.code.gson/gson@2.14.0",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "com.google.code.gson:gson",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd42" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/google/gson/" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/com.google.code.gson/gson@2.14.0",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd47",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd48",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0.jar",
+    "software_packageVersion" : "2.52.0",
+    "software_homePage" : "https://errorprone.info/error_prone_annotations",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/com.google.errorprone/error_prone_annotations@2.52.0",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "com.google.errorprone:error_prone_annotations",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd48" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/google/error-prone/error_prone_annotations" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/com.google.errorprone/error_prone_annotations@2.52.0",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd53",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd9",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/spdx/spdx-java-core/1.0.5/spdx-java-core-1.0.5.jar",
+    "software_packageVersion" : "1.0.5",
+    "software_homePage" : "https://github.com/spdx/spdx-java-core",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.spdx/spdx-java-core@1.0.5",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.spdx:spdx-java-core",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd9" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/spdx/spdx-java-core" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.spdx/spdx-java-core@1.0.5",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd58",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd9",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/spdx/spdx-java-model-2_X/1.0.5/spdx-java-model-2_X-1.0.5.jar",
+    "software_packageVersion" : "1.0.5",
+    "software_homePage" : "https://github.com/spdx/spdx-java-model-2_X",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.spdx/spdx-java-model-2_X@1.0.5",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.spdx:spdx-java-model-2_X",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd9" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/spdx/spdx-java-model-2_X" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.spdx/spdx-java-model-2_X@1.0.5",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd63",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd9",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/spdx/spdx-java-model-3_0/1.0.5/spdx-java-model-3_0-1.0.5.jar",
+    "software_packageVersion" : "1.0.5",
+    "software_homePage" : "https://github.com/spdx/spdx-java-model-3_0",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.spdx/spdx-java-model-3_0@1.0.5",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.spdx:spdx-java-model-3_0",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd9" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/spdx/spdx-java-model-3_0" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.spdx/spdx-java-model-3_0@1.0.5",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd68",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd9",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/spdx/spdx-jackson-store/2.0.7/spdx-jackson-store-2.0.7.jar",
+    "software_packageVersion" : "2.0.7",
+    "software_homePage" : "http://spdx.org",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.spdx/spdx-jackson-store@2.0.7",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.spdx:spdx-jackson-store",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd9" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/spdx/spdx-java-jackson-store" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.spdx/spdx-jackson-store@2.0.7",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd73",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd74",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.22.2/jackson-core-2.22.2.jar",
+    "software_packageVersion" : "2.22.2",
+    "software_homePage" : "https://github.com/FasterXML/jackson-core",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.22.2",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "com.fasterxml.jackson.core:jackson-core",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd74" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/FasterXML/jackson-core" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.22.2",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd79",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd74",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.22.2/jackson-databind-2.22.2.jar",
+    "software_packageVersion" : "2.22.2",
+    "software_homePage" : "https://github.com/FasterXML/jackson",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.22.2",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "com.fasterxml.jackson.core:jackson-databind",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd74" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/FasterXML/jackson-databind" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.22.2",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd84",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd74",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.22/jackson-annotations-2.22.jar",
+    "software_packageVersion" : "2.22",
+    "software_homePage" : "https://github.com/FasterXML/jackson",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.22",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "com.fasterxml.jackson.core:jackson-annotations",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd74" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/FasterXML/jackson-annotations" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.22",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd89",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd74",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.22.2/jackson-dataformat-xml-2.22.2.jar",
+    "software_packageVersion" : "2.22.2",
+    "software_homePage" : "https://github.com/FasterXML/jackson-dataformat-xml",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-xml@2.22.2",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "com.fasterxml.jackson.dataformat:jackson-dataformat-xml",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd74" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "http://github.com/FasterXML/jackson-dataformat-xml" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-xml@2.22.2",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd94",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd95",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/codehaus/woodstox/stax2-api/4.3.0/stax2-api-4.3.0.jar",
+    "software_packageVersion" : "4.3.0",
+    "software_homePage" : "http://github.com/FasterXML/stax2-api",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.codehaus.woodstox/stax2-api@4.3.0",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.codehaus.woodstox:stax2-api",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd95" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "http://github.com/FasterXML/stax2-api" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.codehaus.woodstox/stax2-api@4.3.0",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd102",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd103",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/com/fasterxml/woodstox/woodstox-core/7.2.0/woodstox-core-7.2.0.jar",
+    "software_packageVersion" : "7.2.0",
+    "software_homePage" : "https://github.com/FasterXML/woodstox",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/com.fasterxml.woodstox/woodstox-core@7.2.0",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "com.fasterxml.woodstox:woodstox-core",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd103" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/FasterXML/woodstox" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/com.fasterxml.woodstox/woodstox-core@7.2.0",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd108",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd74",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.22.2/jackson-dataformat-yaml-2.22.2.jar",
+    "software_packageVersion" : "2.22.2",
+    "software_homePage" : "https://github.com/FasterXML/jackson-dataformats-text",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml@2.22.2",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "com.fasterxml.jackson.dataformat:jackson-dataformat-yaml",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd74" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/FasterXML/jackson-dataformats-text/jackson-dataformat-yaml" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml@2.22.2",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd113",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd114",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.5/snakeyaml-2.5.jar",
+    "software_packageVersion" : "2.5",
+    "software_homePage" : "https://bitbucket.org/snakeyaml/snakeyaml",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.yaml/snakeyaml@2.5",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.yaml:snakeyaml",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd115", "https://example.com/UUID#SPDXRef-gnrtd114" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://bitbucket.org/snakeyaml/snakeyaml/src" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.yaml/snakeyaml@2.5",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd120",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd121",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/json/json/20260814/json-20260814.jar",
+    "software_packageVersion" : "20260814",
+    "software_homePage" : "https://github.com/douglascrockford/JSON-java",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.json/json@20260814",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.json:json",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd121" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/douglascrockford/JSON-java.git" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.json/json@20260814",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd128",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd23",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/apache/maven/maven-model-builder/3.10.2/maven-model-builder-3.10.2.jar",
+    "software_packageVersion" : "3.10.2",
+    "software_homePage" : "https://maven.apache.org/ref/3.10.2/maven-model-builder/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.apache.maven/maven-model-builder@3.10.2",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.apache.maven:maven-model-builder",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd23" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/apache/maven/tree/maven-3.10.2/maven-model-builder" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.apache.maven/maven-model-builder@3.10.2",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd133",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd134",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.30.0/plexus-interpolation-1.30.0.jar",
+    "software_packageVersion" : "1.30.0",
+    "software_homePage" : "https://codehaus-plexus.github.io/plexus-pom/plexus-interpolation/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.codehaus.plexus/plexus-interpolation@1.30.0",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.codehaus.plexus:plexus-interpolation",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd134" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "http://github.com/codehaus-plexus/plexus-interpolation/tree/plexus-interpolation-1.30.0/" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.codehaus.plexus/plexus-interpolation@1.30.0",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd139",
+    "type" : "software_Package",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/javax/inject/javax.inject/1/javax.inject-1.jar",
+    "software_packageVersion" : "1",
+    "software_homePage" : "http://code.google.com/p/atinject/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/javax.inject/javax.inject@1",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "javax.inject:javax.inject",
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "http://code.google.com/p/atinject/source/checkout" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/javax.inject/javax.inject@1",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd144",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd23",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/3.10.2/maven-model-3.10.2.jar",
+    "software_packageVersion" : "3.10.2",
+    "software_homePage" : "https://maven.apache.org/ref/3.10.2/maven-model/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.apache.maven/maven-model@3.10.2",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.apache.maven:maven-model",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd23" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/apache/maven/tree/maven-3.10.2/maven-model" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.apache.maven/maven-model@3.10.2",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd149",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd134",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.6.4/plexus-utils-3.6.4.jar",
+    "software_packageVersion" : "3.6.4",
+    "software_homePage" : "https://codehaus-plexus.github.io/plexus-utils/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.codehaus.plexus/plexus-utils@3.6.4",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.codehaus.plexus:plexus-utils",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd134" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/codehaus-plexus/plexus-utils/tree/plexus-utils-3.6.4/" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.codehaus.plexus/plexus-utils@3.6.4",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd154",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd23",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.10.2/maven-artifact-3.10.2.jar",
+    "software_packageVersion" : "3.10.2",
+    "software_homePage" : "https://maven.apache.org/ref/3.10.2/maven-artifact/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.apache.maven/maven-artifact@3.10.2",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.apache.maven:maven-artifact",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd23" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/apache/maven/tree/maven-3.10.2/maven-artifact" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.apache.maven/maven-artifact@3.10.2",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd159",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd23",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/apache/maven/maven-builder-support/3.10.2/maven-builder-support-3.10.2.jar",
+    "software_packageVersion" : "3.10.2",
+    "software_homePage" : "https://maven.apache.org/ref/3.10.2/maven-builder-support/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.apache.maven/maven-builder-support@3.10.2",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.apache.maven:maven-builder-support",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd23" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/apache/maven/tree/maven-3.10.2/maven-builder-support" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.apache.maven/maven-builder-support@3.10.2",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd164",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd165",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.inject/1.1.2/org.eclipse.sisu.inject-1.1.2.jar",
+    "software_packageVersion" : "1.1.2",
+    "software_homePage" : "https://eclipse.dev/sisu/org.eclipse.sisu.inject/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.eclipse.sisu/org.eclipse.sisu.inject@1.1.2",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.eclipse.sisu:org.eclipse.sisu.inject",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd165" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/eclipse-sisu/sisu-project/tree/main/org.eclipse.sisu.inject" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.eclipse.sisu/org.eclipse.sisu.inject@1.1.2",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd171",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd172",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.11.1/asm-9.11.1.jar",
+    "software_packageVersion" : "9.11.1",
+    "software_homePage" : "http://asm.ow2.io/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.ow2.asm/asm@9.11.1",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.ow2.asm:asm",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd172" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://gitlab.ow2.org/asm/asm/" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.ow2.asm/asm@9.11.1",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd178",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd9",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/spdx/spdx-v3jsonld-store/1.0.6/spdx-v3jsonld-store-1.0.6.jar",
+    "software_packageVersion" : "1.0.6",
+    "software_homePage" : "http://spdx.org",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.spdx/spdx-v3jsonld-store@1.0.6",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.spdx:spdx-v3jsonld-store",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd9" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/spdx/spdx-java-v3jsonld-store" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.spdx/spdx-v3jsonld-store@1.0.6",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd183",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd23",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/commons-validator/commons-validator/1.11.0/commons-validator-1.11.0.jar",
+    "software_packageVersion" : "1.11.0",
+    "software_homePage" : "https://commons.apache.org/proper/commons-validator/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/commons-validator/commons-validator@1.11.0",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "commons-validator:commons-validator",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd23" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://gitbox.apache.org/repos/asf?p=commons-validator.git/commons-validator" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/commons-validator/commons-validator@1.11.0",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd188",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd23",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/commons-beanutils/commons-beanutils/1.11.0/commons-beanutils-1.11.0.jar",
+    "software_packageVersion" : "1.11.0",
+    "software_homePage" : "https://commons.apache.org/proper/commons-beanutils",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/commons-beanutils/commons-beanutils@1.11.0",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "commons-beanutils:commons-beanutils",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd23" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://gitbox.apache.org/repos/asf?p=commons-beanutils.git" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/commons-beanutils/commons-beanutils@1.11.0",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd193",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd23",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.4.0/commons-logging-1.4.0.jar",
+    "software_packageVersion" : "1.4.0",
+    "software_homePage" : "https://commons.apache.org/proper/commons-logging/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/commons-logging/commons-logging@1.4.0",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "commons-logging:commons-logging",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd23" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://gitbox.apache.org/repos/asf/commons-logging" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/commons-logging/commons-logging@1.4.0",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd198",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd199",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar",
+    "software_packageVersion" : "3.2.2",
+    "software_homePage" : "http://commons.apache.org/collections/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/commons-collections/commons-collections@3.2.2",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "commons-collections:commons-collections",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd199" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "http://svn.apache.org/viewvc/commons/proper/collections/trunk" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/commons-collections/commons-collections@3.2.2",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd204",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd199",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/commons-digester/commons-digester/2.1/commons-digester-2.1.jar",
+    "software_packageVersion" : "2.1",
+    "software_homePage" : "http://commons.apache.org/digester/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/commons-digester/commons-digester@2.1",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "commons-digester:commons-digester",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd199" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "http://svn.apache.org/viewvc/commons/proper/digester/tags/DIGESTER_2_1_RC2" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/commons-digester/commons-digester@2.1",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd209",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd210",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/metaeffekt/bundle/jsonschemafriend/ae-jsonschemafriend-core/0.12.5-1/ae-jsonschemafriend-core-0.12.5-1.jar",
+    "software_packageVersion" : "0.12.5-1",
+    "software_homePage" : "https://github.com/org-metaeffekt/jsonschemafriend",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.metaeffekt.bundle.jsonschemafriend/ae-jsonschemafriend-core@0.12.5-1",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.metaeffekt.bundle.jsonschemafriend:ae-jsonschemafriend-core",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd210" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "git://github.com/jimblackler/jsonschemafriend.git" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.metaeffekt.bundle.jsonschemafriend/ae-jsonschemafriend-core@0.12.5-1",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd215",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd216",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/com/damnhandy/handy-uri-templates/2.1.8/handy-uri-templates-2.1.8.jar",
+    "software_packageVersion" : "2.1.8",
+    "software_homePage" : "https://github.com/damnhandy/Handy-URI-Templates",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/com.damnhandy/handy-uri-templates@2.1.8",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "com.damnhandy:handy-uri-templates",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd216" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/damnhandy/Handy-URI-Templates.git" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/com.damnhandy/handy-uri-templates@2.1.8",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd221",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd222",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/joda-time/joda-time/2.10.2/joda-time-2.10.2.jar",
+    "software_packageVersion" : "2.10.2",
+    "software_homePage" : "https://www.joda.org/joda-time/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/joda-time/joda-time@2.10.2",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "joda-time:joda-time",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd222" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/JodaOrg/joda-time" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/joda-time/joda-time@2.10.2",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd227",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd228",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/com/ibm/icu/icu4j/75.1/icu4j-75.1.jar",
+    "software_packageVersion" : "75.1",
+    "software_homePage" : "https://icu.unicode.org/main/icu4j/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/com.ibm.icu/icu4j@75.1",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "com.ibm.icu:icu4j",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd228" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/unicode-org/icu/main/icu4j" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/com.ibm.icu/icu4j@75.1",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd234",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd235",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/jruby/joni/joni/2.2.1/joni-2.2.1.jar",
+    "software_packageVersion" : "2.2.1",
+    "software_homePage" : "http://nexus.sonatype.org/oss-repository-hosting.html/joni",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.jruby.joni/joni@2.2.1",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.jruby.joni:joni",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd235" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/jruby/joni" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.jruby.joni/joni@2.2.1",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd240",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd235",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/jruby/jcodings/jcodings/1.0.58/jcodings-1.0.58.jar",
+    "software_packageVersion" : "1.0.58",
+    "software_homePage" : "http://nexus.sonatype.org/oss-repository-hosting.html/jcodings",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.jruby.jcodings/jcodings@1.0.58",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.jruby.jcodings:jcodings",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd241", "https://example.com/UUID#SPDXRef-gnrtd235" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/jruby/jcodings" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.jruby.jcodings/jcodings@1.0.58",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd246",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd247",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.8.0-jre/guava-33.8.0-jre.jar",
+    "software_packageVersion" : "33.8.0-jre",
+    "software_homePage" : "https://github.com/google/guava",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/com.google.guava/guava@33.8.0-jre",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "com.google.guava:guava",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd247" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/google/guava/guava" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/com.google.guava/guava@33.8.0-jre",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd252",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd253",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar",
+    "software_packageVersion" : "1.0.3",
+    "software_homePage" : "https://github.com/google/guava/failureaccess",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/com.google.guava/failureaccess@1.0.3",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "com.google.guava:failureaccess",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd254" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/google/guava/failureaccess" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/com.google.guava/failureaccess@1.0.3",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd259",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd253",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+    "software_packageVersion" : "9999.0-empty-to-avoid-conflict-with-guava",
+    "software_homePage" : "https://github.com/google/guava/listenablefuture",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "com.google.guava:listenablefuture",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd254" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/google/guava/listenablefuture" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd264",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd265",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.1/jspecify-1.0.1.jar",
+    "software_packageVersion" : "1.0.1",
+    "software_homePage" : "https://jspecify.dev/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/org.jspecify/jspecify@1.0.1",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "org.jspecify:jspecify",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd247", "https://example.com/UUID#SPDXRef-gnrtd265", "https://example.com/UUID#SPDXRef-gnrtd266" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "https://github.com/jspecify/jspecify/" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/org.jspecify/jspecify@1.0.1",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd271",
+    "type" : "software_Package",
+    "suppliedBy" : "https://example.com/UUID#SPDXRef-gnrtd42",
+    "software_downloadLocation" : "https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar",
+    "software_packageVersion" : "3.1",
+    "software_homePage" : "https://github.com/google/j2objc/",
+    "externalIdentifier" : [ {
+      "type" : "ExternalIdentifier",
+      "identifier" : "pkg:maven/com.google.j2objc/j2objc-annotations@3.1",
+      "externalIdentifierType" : "packageUrl"
+    } ],
+    "name" : "com.google.j2objc:j2objc-annotations",
+    "originatedBy" : [ "https://example.com/UUID#SPDXRef-gnrtd272" ],
+    "software_primaryPurpose" : "library",
+    "externalRef" : [ {
+      "type" : "ExternalRef",
+      "locator" : [ "http://github.com/google/j2objc" ],
+      "externalRefType" : "vcs"
+    } ],
+    "software_packageUrl" : "pkg:maven/com.google.j2objc/j2objc-annotations@3.1",
+    "creationInfo" : "_:creationInfo_0"
+  }, {
+    "spdxId" : "https://example.com/UUID#SPDXRef-gnrtd2",
+    "type" : "software_Sbom",
+    "rootElement" : [ "https://example.com/UUID#SPDXRef-gnrtd5" ],
+    "software_sbomType" : [ "build" ],
+    "creationInfo" : "_:creationInfo_0"
+  } ]
+}
