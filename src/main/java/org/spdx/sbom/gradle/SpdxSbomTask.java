@@ -25,6 +25,7 @@ import javax.inject.Inject;
 import org.gradle.api.DefaultTask;
 import org.gradle.api.artifacts.component.ComponentArtifactIdentifier;
 import org.gradle.api.artifacts.result.ResolvedComponentResult;
+import org.gradle.api.file.ConfigurableFileCollection;
 import org.gradle.api.file.RegularFileProperty;
 import org.gradle.api.model.ObjectFactory;
 import org.gradle.api.provider.ListProperty;
@@ -32,9 +33,12 @@ import org.gradle.api.provider.MapProperty;
 import org.gradle.api.provider.Property;
 import org.gradle.api.services.ServiceReference;
 import org.gradle.api.tasks.Input;
+import org.gradle.api.tasks.InputFiles;
 import org.gradle.api.tasks.Internal;
 import org.gradle.api.tasks.Optional;
 import org.gradle.api.tasks.OutputFile;
+import org.gradle.api.tasks.PathSensitive;
+import org.gradle.api.tasks.PathSensitivity;
 import org.gradle.api.tasks.TaskAction;
 import org.gradle.work.DisableCachingByDefault;
 import org.spdx.jacksonstore.MultiFormatStore;
@@ -69,6 +73,15 @@ public abstract class SpdxSbomTask extends DefaultTask {
 
   @Input
   abstract MapProperty<ComponentArtifactIdentifier, File> getResolvedArtifacts();
+
+  @InputFiles
+  @PathSensitive(PathSensitivity.NAME_ONLY)
+  abstract ConfigurableFileCollection getProjectFiles();
+
+  // the hashes in the sbom depend on the content of these files
+  @InputFiles
+  @PathSensitive(PathSensitivity.NAME_ONLY)
+  abstract ConfigurableFileCollection getProjectDependencyFiles();
 
   @Input
   @Optional
@@ -164,6 +177,7 @@ public abstract class SpdxSbomTask extends DefaultTask {
             getLogger(),
             modelStore,
             getResolvedArtifacts().get(),
+            getProjectFiles().getFiles(),
             getMavenRepositoryUris(),
             getPoms().get(),
             getTaskExtension().getOrNull(),

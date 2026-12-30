@@ -30,6 +30,7 @@ import org.gradle.api.Project;
 import org.gradle.api.Task;
 import org.gradle.api.Transformer;
 import org.gradle.api.artifacts.component.ComponentArtifactIdentifier;
+import org.gradle.api.artifacts.component.ProjectComponentIdentifier;
 import org.gradle.api.artifacts.repositories.ArtifactRepository;
 import org.gradle.api.artifacts.repositories.MavenArtifactRepository;
 import org.gradle.api.artifacts.result.ArtifactResult;
@@ -163,6 +164,13 @@ public class SpdxSbomPlugin implements Plugin<Project> {
                   t.getIgnoreNonMavenDependencies().set(target.getIgnoreNonMavenDependencies());
                   t.getConcludedLicenseFromDeclared().set(target.getConcludedLicenseFromDeclared());
 
+                  boolean isSpdx3 =
+                      DocumentInfo.SPDX_VERSION_3.equals(
+                          t.getDocumentInfo().get().getSpdxVersion());
+                  if (isSpdx3) {
+                    t.getProjectFiles().from(target.getProjectFiles());
+                  }
+
                   boolean hasAndroidPlugin = project.getPlugins().hasPlugin("com.android.base");
 
                   List<String> configurationNames = target.getConfigurations().get();
@@ -197,6 +205,9 @@ public class SpdxSbomPlugin implements Plugin<Project> {
                               .getResolvedArtifacts();
                     }
                     t.getResolvedArtifacts().putAll(artifacts.map(new ArtifactTransformer()));
+                    if (isSpdx3) {
+                      t.getProjectDependencyFiles().from(artifacts.map(new ProjectFiles()));
+                    }
 
                     Provider<ResolvedComponentResult> rootComponent =
                         project
@@ -257,6 +268,18 @@ public class SpdxSbomPlugin implements Plugin<Project> {
         .putAll(projectRepositories)
         .putAll(settingsRepositories)
         .build();
+  }
+
+  private static class ProjectFiles
+      implements Transformer<List<File>, Collection<ResolvedArtifactResult>> {
+
+    @Override
+    public List<File> transform(Collection<ResolvedArtifactResult> resolvedArtifactResults) {
+      return resolvedArtifactResults.stream()
+          .filter(x -> x.getId().getComponentIdentifier() instanceof ProjectComponentIdentifier)
+          .map(ResolvedArtifactResult::getFile)
+          .collect(Collectors.toList());
+    }
   }
 
   private static class ArtifactTransformer

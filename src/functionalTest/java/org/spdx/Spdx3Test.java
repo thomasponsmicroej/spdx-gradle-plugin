@@ -16,6 +16,7 @@
 package org.spdx;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
@@ -610,6 +611,117 @@ public class Spdx3Test {
     assertEquals(
         List.of("git+https://git.duck.com"),
         getLocators(graph.getElement("software_Package", "sub-project")));
+  }
+
+  @Test
+  void projectFilesAndDependencyData() throws IOException, SpdxVerificationException {
+    var test =
+        FunctionalTest.newTest(projectDir)
+            .newKotlinSettings("spdx-functional-test-project", "sub-project")
+            .newFile(
+                "build.gradle.kts",
+                """
+                plugins {
+                  id("org.spdx.sbom")
+                  java
+                }
+                version = 1
+                repositories {
+                  mavenCentral()
+                  maven {
+                    url = uri("repo")
+                  }
+                }
+                dependencies {
+                  implementation(project(":sub-project"))
+                  implementation("org.example:local:1.0.0")
+                  implementation("com.fasterxml.jackson.core:jackson-annotations:2.15.2")
+                }
+                spdxSbom {
+                  onlyUseLocalLicenses.set(true)
+                  spdxVersion.set("3.0.1")
+                  targets {
+                    create("release") {
+                      projectFiles.from(tasks.jar)
+                      dependency("org.example:*") {
+                        creator.set("Organization: Goose Inc")
+                        creatorUrl.set("https://example.com/goose")
+                        license.set("MIT")
+                      }
+                      dependency("*") {
+                        creator.set("Organization: Duck Inc (duck@example.com)")
+                        license.set("Duck License")
+                      }
+                    }
+                  }
+                }
+                """)
+            .newFile(
+                "repo/org/example/local/1.0.0/local-1.0.0.pom",
+                """
+                <project>
+                  <modelVersion>4.0.0</modelVersion>
+                  <groupId>org.example</groupId>
+                  <artifactId>local</artifactId>
+                  <version>1.0.0</version>
+                </project>
+                """)
+            .newFile("repo/org/example/local/1.0.0/local-1.0.0.jar", "content")
+            .newFile("sub-project/build.gradle.kts", "plugins { java }\nversion = 2\n")
+            .newFile("sub-project/src/main/resources/file.txt", "before");
+
+    var runner =
+        test.newGradleRunner()
+            .withArguments("spdxSbomForRelease", "--stacktrace", "--configuration-cache");
+    runner.build();
+
+    var sbomFile = test.getFile("build/spdx/release.spdx3.json");
+    var graph = Spdx3Graph.parse(test.verifySpdx3(sbomFile));
+    String local = "org.example:local";
+    String annotations = "com.fasterxml.jackson.core:jackson-annotations";
+    assertEquals(
+        Map.of(
+            "spdx-functional-test-project",
+            Set.of("spdx-functional-test-project-1.jar"),
+            "sub-project",
+            Set.of("sub-project-2.jar"),
+            local,
+            Set.of("local-1.0.0.jar"),
+            annotations,
+            Set.of("jackson-annotations-2.15.2.jar")),
+        graph.getTargets("hasDistributionArtifact"));
+
+    var pkg = graph.getElement("software_Package", local);
+    assertEquals(List.of("Goose Inc"), graph.getNames(pkg, "originatedBy"));
+    assertEquals(
+        pkg.getAsJsonArray("originatedBy").get(0).getAsString(),
+        pkg.get("suppliedBy").getAsString());
+    assertEquals(Set.of("NoAssertionLicense"), graph.getTargets("hasDeclaredLicense").get(local));
+    assertEquals(Set.of("MIT"), graph.getTargets("hasConcludedLicense").get(local));
+
+    // the data of the pom is not replaced
+    assertEquals(
+        List.of("FasterXML"),
+        graph.getNames(graph.getElement("software_Package", annotations), "originatedBy"));
+    assertEquals(
+        Set.of("NoAssertionLicense"), graph.getTargets("hasConcludedLicense").get(annotations));
+
+    var subProjectHash = getSha256(graph, "sub-project-2.jar");
+    Files.writeString(test.getFile("sub-project/src/main/resources/file.txt"), "after");
+    runner.build();
+    assertNotEquals(
+        subProjectHash,
+        getSha256(Spdx3Graph.parse(test.verifySpdx3(sbomFile)), "sub-project-2.jar"));
+  }
+
+  private static String getSha256(Spdx3Graph graph, String filename) {
+    for (JsonElement hash :
+        graph.getElement("software_File", filename).getAsJsonArray("verifiedUsing")) {
+      if ("sha256".equals(hash.getAsJsonObject().get("algorithm").getAsString())) {
+        return hash.getAsJsonObject().get("hashValue").getAsString();
+      }
+    }
+    throw new AssertionError("no sha256 for " + filename);
   }
 
   @Test

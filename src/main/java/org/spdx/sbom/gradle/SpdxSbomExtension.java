@@ -15,9 +15,14 @@
  */
 package org.spdx.sbom.gradle;
 
+import java.util.ArrayList;
+import java.util.List;
+import javax.inject.Inject;
 import org.gradle.api.Action;
 import org.gradle.api.NamedDomainObjectContainer;
+import org.gradle.api.file.ConfigurableFileCollection;
 import org.gradle.api.file.RegularFileProperty;
+import org.gradle.api.model.ObjectFactory;
 import org.gradle.api.provider.ListProperty;
 import org.gradle.api.provider.Property;
 import org.gradle.api.tasks.Nested;
@@ -58,6 +63,35 @@ public interface SpdxSbomExtension {
     }
 
     public abstract Property<String> getLicense();
+
+    public abstract ConfigurableFileCollection getProjectFiles();
+
+    private final List<Dependency> dependencies = new ArrayList<>();
+
+    @Inject
+    protected abstract ObjectFactory getObjects();
+
+    public List<Dependency> getDependencies() {
+      return dependencies;
+    }
+
+    /** Adds data that the POM of a dependency does not have, for example for "com.example:*". */
+    public void dependency(String pattern, Action<? super Dependency> configure) {
+      var dependency = getObjects().newInstance(Dependency.class);
+      dependency.getPattern().set(pattern);
+      configure.execute(dependency);
+      dependencies.add(dependency);
+    }
+  }
+
+  interface Dependency {
+    Property<String> getPattern();
+
+    Property<String> getCreator();
+
+    Property<String> getCreatorUrl();
+
+    Property<String> getLicense();
   }
 
   abstract class Scm {

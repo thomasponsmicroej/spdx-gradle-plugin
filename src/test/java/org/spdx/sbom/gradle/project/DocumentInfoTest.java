@@ -24,6 +24,7 @@ import org.gradle.testfixtures.ProjectBuilder;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
 import org.junit.jupiter.params.provider.MethodSource;
 import org.spdx.sbom.gradle.SpdxSbomExtension;
 import org.spdx.sbom.gradle.SpdxSbomExtension.UberPackage;
@@ -66,6 +67,22 @@ class DocumentInfoTest {
     Assertions.assertEquals(Optional.of("test-creator"), di.getCreator());
     Optional<UberPackageInfo> rp = di.getUberPackageInfo();
     Assertions.assertTrue(rp.isPresent());
+  }
+
+  @ParameterizedTest
+  @CsvSource({
+    "com.example:goose, true",
+    "com.example:*, true",
+    "com.*, true",
+    "*, true",
+    "com.example, false",
+    "com.example:goos, false",
+    "comXexample:goose, false",
+    "org.example:*, false"
+  })
+  void dependencyInfo_matches(String pattern, boolean expected) {
+    var dependency = ImmutableDependencyInfo.builder().pattern(pattern).build();
+    Assertions.assertEquals(expected, dependency.matches("com.example", "goose"));
   }
 
   @Test

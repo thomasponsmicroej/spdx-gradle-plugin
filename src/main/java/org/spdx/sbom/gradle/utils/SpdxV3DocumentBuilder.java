@@ -27,6 +27,7 @@ import java.time.format.DateTimeFormatter;
 import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.Comparator;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.LinkedHashMap;
@@ -37,8 +38,10 @@ import java.util.Map;
 import java.util.Map.Entry;
 import java.util.Optional;
 import java.util.Set;
+import java.util.function.Function;
 import java.util.stream.Collectors;
 import javax.annotation.Nullable;
+import org.gradle.api.GradleException;
 import org.gradle.api.artifacts.ModuleVersionIdentifier;
 import org.gradle.api.artifacts.component.ComponentArtifactIdentifier;
 import org.gradle.api.artifacts.component.ComponentIdentifier;
@@ -77,6 +80,7 @@ import org.spdx.library.model.v3_0_1.software.SpdxPackage;
 import org.spdx.library.model.v3_0_1.software.SpdxPackage.SpdxPackageBuilder;
 import org.spdx.sbom.gradle.extensions.SpdxSbomTaskExtension;
 import org.spdx.sbom.gradle.maven.PomInfo;
+import org.spdx.sbom.gradle.maven.PomInfo.LicenseInfo;
 import org.spdx.sbom.gradle.project.DocumentInfo;
 import org.spdx.sbom.gradle.project.ProjectInfo;
 import org.spdx.sbom.gradle.project.ScmInfo;
@@ -102,6 +106,8 @@ public class SpdxV3DocumentBuilder {
   private final Optional<AnyLicenseInfo> thisProjectLicense;
   private final Map<String, ProjectInfo> allProjectInfo;
   private final Map<ComponentIdentifier, Set<File>> resolvedExternalArtifacts;
+  private final Map<ComponentIdentifier, Set<File>> projectDependencyFiles;
+  private final Set<File> projectFiles;
   private final Map<String, URI> mavenArtifactRepositories;
   private final Map<String, PomInfo> poms;
   private final Logger logger;
@@ -129,7 +135,8 @@ public class SpdxV3DocumentBuilder {
       Map<String, ProjectInfo> allProjectInfo,
       Logger logger,
       IModelStore modelStore,
-      Map<ComponentArtifactIdentifier, File> resolvedExternalArtifacts,
+      Map<ComponentArtifactIdentifier, File> resolvedArtifacts,
+      Set<File> projectFiles,
       Map<String, URI> mavenArtifactRepositories,
       Map<String, PomInfo> poms,
       @Nullable SpdxSbomTaskExtension spdxSbomTaskExtension,
@@ -151,18 +158,15 @@ public class SpdxV3DocumentBuilder {
     this.taskExtension = spdxSbomTaskExtension;
     this.ignoreNonMavenDependencies = ignoreNonMavenDependencies;
     this.concludedLicenseFromDeclared = concludedLicenseFromDeclared;
+    this.projectFiles = projectFiles;
     this.resolvedExternalArtifacts =
-        resolvedExternalArtifacts.entrySet().stream()
-            .filter(e -> e.getKey().getComponentIdentifier() instanceof ModuleComponentIdentifier)
-            .collect(
-                Collectors.groupingBy(
-                    e -> e.getKey().getComponentIdentifier(),
-                    Collectors.mapping(
-                        Entry::getValue, Collectors.toCollection(LinkedHashSet::new))));
+        groupByComponent(resolvedArtifacts, ModuleComponentIdentifier.class);
+    this.projectDependencyFiles =
+        groupByComponent(resolvedArtifacts, ProjectComponentIdentifier.class);
 
     // gradle does not add file dependencies to the dependency graph
     var localFiles =
-        resolvedExternalArtifacts.entrySet().stream()
+        resolvedArtifacts.entrySet().stream()
             .filter(
                 e ->
                     !(e.getKey().getComponentIdentifier() instanceof ModuleComponentIdentifier)
@@ -388,6 +392,16 @@ public class SpdxV3DocumentBuilder {
     builder.build();
   }
 
+  private static Map<ComponentIdentifier, Set<File>> groupByComponent(
+      Map<ComponentArtifactIdentifier, File> artifacts, Class<? extends ComponentIdentifier> type) {
+    return artifacts.entrySet().stream()
+        .filter(e -> type.isInstance(e.getKey().getComponentIdentifier()))
+        .collect(
+            Collectors.groupingBy(
+                e -> e.getKey().getComponentIdentifier(),
+                Collectors.mapping(Entry::getValue, Collectors.toCollection(LinkedHashSet::new))));
+  }
+
   private void addLicense(SpdxPackage pkg, Optional<AnyLicenseInfo> license)
       throws InvalidSPDXAnalysisException {
     addLicense(pkg, RelationshipType.HAS_DECLARED_LICENSE, license);
@@ -459,7 +473,7 @@ public class SpdxV3DocumentBuilder {
   }
 
   private SpdxPackage createProjectPackage(ResolvedComponentResult resolvedComponentResult)
-      throws InvalidSPDXAnalysisException {
+      throws InvalidSPDXAnalysisException, IOException {
     var projectId = (ProjectComponentIdentifier) resolvedComponentResult.getId();
     var pi = getResolvedProjectInfo(projectId.getProjectPath());
 
@@ -494,6 +508,7 @@ public class SpdxV3DocumentBuilder {
       builder.addExternalRef(createVcsRef(locator));
     }
     var pkg = builder.build();
+    addFiles(pkg, getProjectFiles(projectId), file -> null);
     addLicense(
         pkg,
         pi.getPath().equals(thisProject.getPath())
@@ -578,8 +593,12 @@ public class SpdxV3DocumentBuilder {
         }
       }
     }
-    agents.getSupplier(pomInfo).ifPresent(builder::setSuppliedBy);
-    var originators = agents.getOriginators(pomInfo);
+    var configuredCreator = getConfiguredCreator(moduleId);
+    agents.getSupplier(pomInfo).or(() -> configuredCreator).ifPresent(builder::setSuppliedBy);
+    List<Agent> originators = new ArrayList<>(agents.getOriginators(pomInfo));
+    if (configuredCreator.isPresent() && originators.stream().noneMatch(agents::hasContact)) {
+      originators.add(configuredCreator.get());
+    }
     if (originators.isEmpty()) {
       logger.info("no component creator found in the POM file of " + moduleId);
     }
@@ -590,14 +609,27 @@ public class SpdxV3DocumentBuilder {
     }
     var pkg = builder.build();
 
-    List<SpdxFile> files = new ArrayList<>();
-    for (File dependencyFile : sortedFiles) {
-      files.add(createFile(moduleId, dependencyFile, repoUri));
-    }
-    addRelationship(
-        pkg, RelationshipType.HAS_DISTRIBUTION_ARTIFACT, files, RelationshipCompleteness.COMPLETE);
+    var downloadRepoUri = repoUri;
+    addFiles(
+        pkg,
+        sortedFiles,
+        file ->
+            downloadRepoUri != null
+                ? URIs.toDownloadLocation(downloadRepoUri, moduleId, file.getName()).toString()
+                : null);
 
-    addLicense(pkg, licenses.asSpdxLicense(pomInfo.getLicenses()));
+    var declaredLicense = licenses.asSpdxLicense(pomInfo.getLicenses());
+    var configuredLicense =
+        declaredLicense.isEmpty() ? getConfiguredLicense(moduleId) : Optional.<String>empty();
+    if (configuredLicense.isPresent()) {
+      addLicense(pkg, RelationshipType.HAS_DECLARED_LICENSE, declaredLicense);
+      addLicense(
+          pkg,
+          RelationshipType.HAS_CONCLUDED_LICENSE,
+          licenses.asSpdxLicense(List.of(LicenseInfo.of(configuredLicense.get(), null))));
+    } else {
+      addLicense(pkg, declaredLicense);
+    }
 
     return Optional.of(pkg);
   }
@@ -611,8 +643,59 @@ public class SpdxV3DocumentBuilder {
     }
   }
 
-  private SpdxFile createFile(
-      ModuleVersionIdentifier moduleId, File dependencyFile, @Nullable URI repoUri)
+  private Optional<Agent> getConfiguredCreator(ModuleVersionIdentifier moduleId)
+      throws InvalidSPDXAnalysisException {
+    for (var dependency : documentInfo.getDependencies()) {
+      if (dependency.getCreator().isPresent()
+          && dependency.matches(moduleId.getGroup(), moduleId.getName())) {
+        return parseAgent(dependency.getCreator(), dependency.getCreatorUrl());
+      }
+    }
+    return Optional.empty();
+  }
+
+  private Optional<String> getConfiguredLicense(ModuleVersionIdentifier moduleId) {
+    return documentInfo.getDependencies().stream()
+        .filter(d -> d.matches(moduleId.getGroup(), moduleId.getName()))
+        .flatMap(d -> d.getLicense().stream())
+        .findFirst();
+  }
+
+  private List<File> getProjectFiles(ProjectComponentIdentifier projectId) {
+    Set<File> files = new LinkedHashSet<>();
+    // a project can also give a directory, for example of its classes
+    projectDependencyFiles.getOrDefault(projectId, Set.of()).stream()
+        .filter(File::isFile)
+        .forEach(files::add);
+    if (projectId.getProjectPath().equals(thisProject.getPath())) {
+      for (var file : projectFiles) {
+        if (!file.isFile()) {
+          throw new GradleException("projectFiles only supports existing files: " + file);
+        }
+        files.add(file);
+      }
+    }
+    return files.stream().sorted(Comparator.comparing(File::getName)).collect(Collectors.toList());
+  }
+
+  private void addFiles(
+      SpdxPackage pkg, List<File> files, Function<File, String> toDownloadLocation)
+      throws InvalidSPDXAnalysisException, IOException {
+    if (files.isEmpty()) {
+      return;
+    }
+    List<SpdxFile> spdxFiles = new ArrayList<>();
+    for (File file : files) {
+      spdxFiles.add(createFile(file, toDownloadLocation.apply(file)));
+    }
+    addRelationship(
+        pkg,
+        RelationshipType.HAS_DISTRIBUTION_ARTIFACT,
+        spdxFiles,
+        RelationshipCompleteness.COMPLETE);
+  }
+
+  private SpdxFile createFile(File dependencyFile, @Nullable String downloadLocation)
       throws InvalidSPDXAnalysisException, IOException {
     String filename = dependencyFile.getName();
     var builder =
@@ -637,15 +720,12 @@ public class SpdxV3DocumentBuilder {
                 .setHashValue(sha512)
                 .build());
 
-    if (repoUri != null) {
-      var downloadLocation = URIs.toDownloadLocation(repoUri, moduleId, filename).toString();
-      if (!"NOASSERTION".equals(downloadLocation)) {
-        builder.addExternalRef(
-            doc.createExternalRef(modelStore.getNextId(IdType.Anonymous))
-                .setExternalRefType(ExternalRefType.BINARY_ARTIFACT)
-                .addLocator(downloadLocation)
-                .build());
-      }
+    if (downloadLocation != null && !"NOASSERTION".equals(downloadLocation)) {
+      builder.addExternalRef(
+          doc.createExternalRef(modelStore.getNextId(IdType.Anonymous))
+              .setExternalRefType(ExternalRefType.BINARY_ARTIFACT)
+              .addLocator(downloadLocation)
+              .build());
     }
     return builder.build();
   }

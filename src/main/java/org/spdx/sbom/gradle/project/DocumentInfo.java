@@ -15,8 +15,11 @@
  */
 package org.spdx.sbom.gradle.project;
 
+import java.util.Arrays;
 import java.util.List;
 import java.util.Optional;
+import java.util.regex.Pattern;
+import java.util.stream.Collectors;
 import org.gradle.api.GradleException;
 import org.gradle.api.provider.Provider;
 import org.immutables.serial.Serial;
@@ -47,6 +50,29 @@ public interface DocumentInfo {
   Optional<String> getSupplier();
 
   Optional<String> getSupplierUrl();
+
+  List<DependencyInfo> getDependencies();
+
+  @Immutable
+  @Serial.Version(1)
+  interface DependencyInfo {
+    String getPattern();
+
+    Optional<String> getCreator();
+
+    Optional<String> getCreatorUrl();
+
+    Optional<String> getLicense();
+
+    /** Matches "group:name", a "*" in the pattern matches any characters. */
+    default boolean matches(String group, String name) {
+      var regex =
+          Arrays.stream(getPattern().split("\\*", -1))
+              .map(Pattern::quote)
+              .collect(Collectors.joining(".*"));
+      return (group + ":" + name).matches(regex);
+    }
+  }
 
   @Immutable
   @Serial.Version(1)
@@ -81,6 +107,15 @@ public interface DocumentInfo {
             .creatorUrl(trimmedOptional(document.getCreatorUrl()))
             .supplier(trimmedOptional(document.getPackageSupplier()))
             .supplierUrl(trimmedOptional(document.getPackageSupplierUrl()));
+    for (var dependency : target.getDependencies()) {
+      builder.addDependencies(
+          ImmutableDependencyInfo.builder()
+              .pattern(dependency.getPattern().get().trim())
+              .creator(trimmedOptional(dependency.getCreator()))
+              .creatorUrl(trimmedOptional(dependency.getCreatorUrl()))
+              .license(trimmedOptional(dependency.getLicense()))
+              .build());
+    }
     var uberPackage = target.getDocument().getUberPackage();
     if (!uberPackage.getName().isPresent()
         && !uberPackage.getSupplier().isPresent()
